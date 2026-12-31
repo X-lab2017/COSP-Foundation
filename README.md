@@ -14,6 +14,12 @@
 
 [全书知识总图](editions/2026-12-26/strategy-100/full.md#p6)　·　[开源知识树](editions/2026-12-26/strategy-100/full.md#p7)　·　[十组案例对读](editions/2026-12-26/strategy-100/full.md#p91)　·　[后记](editions/2026-12-26/strategy-100/full.md#p97)
 
+## 第一章编写基线　2026 年 12 月 27 日
+
+**[第一章　开源让更多人有能力自主创新](editions/2026-12-27/chapter-01/chapter.md)**　·　[打印 PDF](editions/2026-12-27/chapter-01/COSP-20261227-C01.pdf)　·　[可编辑 Word](editions/2026-12-27/chapter-01/COSP-20261227-C01.docx)　·　[编写与排版基线](editions/2026-12-27/chapter-01/README.md)
+
+本章为三篇九章本逐章扩写的第一份定稿，单独编为第 1—8 页。后续各章参考本章的论证方式、案例份量和双面版式。上列 100 页印刷本保留原貌。
+
 ## 两个版本分别维护
 
 本仓库维护三篇九章印刷本 `COSP-20261226-100`。另一本[五篇十六章 · 308 页合订本](https://will-ww.github.io/COSP-Book/reading/)沿用 [COSP-Book 的目录与书签](https://github.com/will-ww/COSP-Book/blob/main/book/current/workbook.md)，版本号为 `COSP-20261225-308`。两册各有独立的章节和页码，引用时请注明版本。
