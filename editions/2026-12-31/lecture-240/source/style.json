@@ -1,0 +1,12 @@
+{
+  "trim_mm": [185, 260],
+  "inner_mm": 19.8,
+  "body_pt": 11.98,
+  "body_leading_pt": 19.8,
+  "columns": 35,
+  "ink": "20262c",
+  "navy": "16385c",
+  "accent": "973a26",
+  "muted": "475e72",
+  "hair": "b0c2d0"
+}

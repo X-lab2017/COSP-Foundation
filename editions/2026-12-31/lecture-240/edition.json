@@ -1,0 +1,545 @@
+{
+  "title": "开源通识读本",
+  "edition": "讲读版",
+  "subtitle": "开源的价值、战略与产业实践",
+  "status": "专家终审稿",
+  "archive_date": "2026-12-31",
+  "id": "COSP-20261231-240",
+  "previous": "../../2026-12-30/full-v1.4/",
+  "companion": {
+    "edition": "研读版",
+    "subtitle": "开源创新的基本原理与方法",
+    "repository": "https://github.com/will-ww/COSP-Book",
+    "baseline": "COSP-20261225-308"
+  },
+  "pages": 240,
+  "numbered_pages": [
+    1,
+    238
+  ],
+  "offset": 2,
+  "pdf": {
+    "original_format": "COSP-20261231-240.pdf",
+    "a4_duplex": "COSP-20261231-240-A4.pdf"
+  },
+  "counts": {
+    "parts": 3,
+    "chapters": 9,
+    "lectures": 27,
+    "paired_readings": 9,
+    "sidebars": 113,
+    "bibliography": 198,
+    "bookmarks_per_pdf": 217,
+    "internal_links_per_pdf": 619,
+    "external_links_per_pdf": 271
+  },
+  "contents": [
+    {
+      "part": "第一篇　国家战略",
+      "part_start": 10,
+      "chapter": "第一章　开源让更多人有能力自主创新",
+      "start": 12,
+      "lectures": [
+        {
+          "title": "第一讲　开源扩大了自主创新的空间",
+          "start": 13
+        },
+        {
+          "title": "第二讲　开源协作让产业需求牵引科研攻关",
+          "start": 20
+        },
+        {
+          "title": "第三讲　开源让一次突破带动更多探索",
+          "start": 26
+        }
+      ],
+      "paired_reading": {
+        "title": "同一项研究，可以写出两部历史",
+        "start": 32
+      },
+      "conclusion": 34
+    },
+    {
+      "part": "第一篇　国家战略",
+      "part_start": 10,
+      "chapter": "第二章　开源支撑自主可控的产业技术体系",
+      "start": 35,
+      "lectures": [
+        {
+          "title": "第四讲　共享基础技术提高产业创新起点",
+          "start": 36
+        },
+        {
+          "title": "第五讲　关键技术的持续供给关系产业安全",
+          "start": 41
+        },
+        {
+          "title": "第六讲　以公共投入补足开源技术的供给缺口",
+          "start": 48
+        }
+      ],
+      "paired_reading": {
+        "title": "备用的本领，平常由谁养着",
+        "start": 54
+      },
+      "conclusion": 56
+    },
+    {
+      "part": "第一篇　国家战略",
+      "part_start": 10,
+      "chapter": "第三章　参与全球开源增强中国的国际竞争力",
+      "start": 57,
+      "lectures": [
+        {
+          "title": "第七讲　从中国产业需求到全球开源议题",
+          "start": 58
+        },
+        {
+          "title": "第八讲　开源生态中的需求侧与供给侧",
+          "start": 63
+        },
+        {
+          "title": "第九讲　以持续贡献赢得开源规则主导权",
+          "start": 68
+        }
+      ],
+      "paired_reading": {
+        "title": "两张相同的排行榜，两个不同的世界",
+        "start": 78
+      },
+      "conclusion": 80
+    },
+    {
+      "part": "第二篇　企业与产业",
+      "part_start": 81,
+      "chapter": "第四章　深耕开源生态构筑企业技术自主权",
+      "start": 83,
+      "lectures": [
+        {
+          "title": "第十讲　开源投入的回报要看产品全周期",
+          "start": 84
+        },
+        {
+          "title": "第十一讲　以开源共建终结产品换代中的“重复造轮子”",
+          "start": 89
+        },
+        {
+          "title": "第十二讲　自主研发筑牢企业开源时代的技术主权",
+          "start": 95
+        }
+      ],
+      "paired_reading": {
+        "title": "明年还要改，今天值得多花多少工夫",
+        "start": 100
+      },
+      "conclusion": 102
+    },
+    {
+      "part": "第二篇　企业与产业",
+      "part_start": 81,
+      "chapter": "第五章　开源做大生态，企业凭专长兑现价值",
+      "start": 103,
+      "lectures": [
+        {
+          "title": "第十三讲　同行共建技术底座，各自凭产品与服务竞逐市场",
+          "start": 104
+        },
+        {
+          "title": "第十四讲　开源互通，为产业伙伴拓宽市场边界",
+          "start": 109
+        },
+        {
+          "title": "第十五讲　凭可靠产品与服务赢得开源回报",
+          "start": 114
+        }
+      ],
+      "paired_reading": {
+        "title": "一份软件值多少钱，先看问的是谁",
+        "start": 120
+      },
+      "conclusion": 122
+    },
+    {
+      "part": "第二篇　企业与产业",
+      "part_start": 81,
+      "chapter": "第六章　融入开源锻造企业自主创新能力",
+      "start": 123,
+      "lectures": [
+        {
+          "title": "第十六讲　内化开源红利须靠自身研发积淀",
+          "start": 124
+        },
+        {
+          "title": "第十七讲　以持续开源贡献赢得技术影响力",
+          "start": 129
+        },
+        {
+          "title": "第十八讲　以开源协作锻造组织级创新能力",
+          "start": 135
+        }
+      ],
+      "paired_reading": {
+        "title": "一句话在两套软件之间丢了",
+        "start": 140
+      },
+      "conclusion": 142
+    },
+    {
+      "part": "第三篇　中国实践与共同治理",
+      "part_start": 143,
+      "chapter": "第七章　开放原子以共同规则凝聚跨企业互信",
+      "start": 145,
+      "lectures": [
+        {
+          "title": "第十九讲　公共性开源资产须由中立机构长效托管",
+          "start": 146
+        },
+        {
+          "title": "第二十讲　以共同治理护航开源生态的制度创新",
+          "start": 151
+        },
+        {
+          "title": "第二十一讲　基金会是利益共享与风险共担的长效基石",
+          "start": 160
+        }
+      ],
+      "paired_reading": {
+        "title": "一次没有被采纳的提议",
+        "start": 168
+      },
+      "conclusion": 170
+    },
+    {
+      "part": "第三篇　中国实践与共同治理",
+      "part_start": 143,
+      "chapter": "第八章　开放原子牵引开源成果走向规模应用",
+      "start": 171,
+      "lectures": [
+        {
+          "title": "第二十二讲　开放原子将企业痛点转化为产业共同课题",
+          "start": 172
+        },
+        {
+          "title": "第二十三讲　从单点试点走向规模应用须靠行业协同",
+          "start": 178
+        },
+        {
+          "title": "第二十四讲　借跨区域协作让单点创新惠及更广产业",
+          "start": 185
+        }
+      ],
+      "paired_reading": {
+        "title": "两地都占优，合起来怎么落后了？",
+        "start": 192
+      },
+      "conclusion": 194
+    },
+    {
+      "part": "第三篇　中国实践与共同治理",
+      "part_start": 143,
+      "chapter": "第九章　开放原子以专业运营护航开源生态基业长青",
+      "start": 195,
+      "lectures": [
+        {
+          "title": "第二十五讲　公益托底与市场投入实现双向互补",
+          "start": 196
+        },
+        {
+          "title": "第二十六讲　以长效评估机制引导下一轮资源投入",
+          "start": 201
+        },
+        {
+          "title": "第二十七讲　青年人才接续铸就开源生态长久活力",
+          "start": 208
+        }
+      ],
+      "paired_reading": {
+        "title": "毕业以后，去哪里找一名学生",
+        "start": 216
+      },
+      "conclusion": 218
+    }
+  ],
+  "archive": {
+    "format": "tar.xz",
+    "parts": [
+      "original/lecture-240.tar.xz.001",
+      "original/lecture-240.tar.xz.002",
+      "original/lecture-240.tar.xz.003"
+    ],
+    "originals": [
+      {
+        "path": "开源通识读本_专家终审打印本.pdf",
+        "bytes": 32311251,
+        "sha256": "21aebca6535824b8b4ea2cfc5ea7600d767c019597d2df91bc0501d3fcb235ee"
+      },
+      {
+        "path": "开源通识读本_专家终审_A4双面打印.pdf",
+        "bytes": 32403972,
+        "sha256": "b24016be1579ead028773dc90f9554d4b16ba55b500bf28d42b0754868e4f2cb"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 39,
+      "sha256": "8a3f5268c61f46ff2b783fbf2f22cbfdbe14b62b765d6f23a6028a2f0b2b012b"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 23,
+      "sha256": "493ca857c8f01cf49869994f14773b30c876e6cf366d2f83c34cf030d82d9831"
+    },
+    {
+      "path": "COSP-20261231-240-A4.pdf",
+      "bytes": 11672604,
+      "sha256": "4719fbd59d12fc93fbd23f2fb1749dd7445ffb5b2425adcecf11ec9c0b631fbc"
+    },
+    {
+      "path": "COSP-20261231-240.pdf",
+      "bytes": 11575519,
+      "sha256": "392ba048844c8fbeba633fea95b5a71720736ab60fd6698d1c1e95321ae22d85"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6716,
+      "sha256": "4a39a15470d6c66c8588025f1a189dd12e9cfd8a70aab15713d1fb83d842dd91"
+    },
+    {
+      "path": "cover.png",
+      "bytes": 570604,
+      "sha256": "7d9772d342e8bdf069d4e39a2aa8124a28d781faeb9b5a8377c267aef587595d"
+    },
+    {
+      "path": "extract.py",
+      "bytes": 14107,
+      "sha256": "108f6664171bf9b2bd17399093e0f2368bee7c73f38c70440350453adc769af0"
+    },
+    {
+      "path": "full.md",
+      "bytes": 574658,
+      "sha256": "139134726c3f0b6823805221673df91746985b4343a245bb91880a110c5f5da7"
+    },
+    {
+      "path": "original/lecture-240.tar.xz.001",
+      "bytes": 11250000,
+      "sha256": "c89397630a91da054c9287c05bde662e795f31c9c180d13564bd00c74b73708e"
+    },
+    {
+      "path": "original/lecture-240.tar.xz.002",
+      "bytes": 11250000,
+      "sha256": "2d7cb51c75de4527afda387871f27bd382374437120bb723c1fa9e18b4a72c73"
+    },
+    {
+      "path": "original/lecture-240.tar.xz.003",
+      "bytes": 6530388,
+      "sha256": "6418eceef0c12e55cc5f25891ff277822b12513804cb76bc4b10a4da950719cd"
+    },
+    {
+      "path": "restore.py",
+      "bytes": 2462,
+      "sha256": "ad6500c25904867e615d5e4e3442cce88cdf5197e4e41af80bc6498d427a65d1"
+    },
+    {
+      "path": "source/.gitignore",
+      "bytes": 38,
+      "sha256": "82d5d5c43a441dbde4f95f9f27bc41b1d010a58da3f894aa2a5bc23880643edb"
+    },
+    {
+      "path": "source/README.md",
+      "bytes": 2799,
+      "sha256": "2d6615e4e4fb78f68bd08cef315aa11be0453d7a9a6a0dddd2d7e9020b70fe2e"
+    },
+    {
+      "path": "source/art/CormorantGaramond_700Bold.ttf",
+      "bytes": 665952,
+      "sha256": "8a41a6f966a0d60daa5065609150ad666347c789432369bb3d7951020a022131"
+    },
+    {
+      "path": "source/art/OFL.txt",
+      "bytes": 4387,
+      "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956"
+    },
+    {
+      "path": "source/art/grove.png",
+      "bytes": 2438921,
+      "sha256": "56312d25572bb82bfbf4d0d57cae793bf96deb8bfb1a55567b714daf346a0889"
+    },
+    {
+      "path": "source/art/logo.png",
+      "bytes": 23175,
+      "sha256": "6f789a5a74ad7b39fc47faceb2a85e8a5066d51135f2f3bea1ee51cffb08a549"
+    },
+    {
+      "path": "source/art/openharmony.png",
+      "bytes": 85193,
+      "sha256": "c3f97d8b500728d49de2fad8b2d43e810690ee1c6c05e299af5ff3ff4f5ec43e"
+    },
+    {
+      "path": "source/art/plan.png",
+      "bytes": 1120739,
+      "sha256": "088ded5ffce48f3bb725e7d3f84ad9af2e24f5133e50d66d4076042cb82813d0"
+    },
+    {
+      "path": "source/art/portrait0.jpg",
+      "bytes": 26531,
+      "sha256": "b2cefea5e1087cfb8b029a8eb1890d8343bb84a491e36dfa883aa5bbce08ee41"
+    },
+    {
+      "path": "source/art/portrait1.jpg",
+      "bytes": 26512,
+      "sha256": "90c5ba330823bbbbb0ca0db122092738d3925a45e7699f2aa17f9a7c57025daf"
+    },
+    {
+      "path": "source/art/portrait2.jpg",
+      "bytes": 22547,
+      "sha256": "9935bec99ed31b34a3ca4e2090a7e8efae44b7ff38ca8a734fe5fa28e0e037ee"
+    },
+    {
+      "path": "source/backmatter.py",
+      "bytes": 1322,
+      "sha256": "7d3811693debaa26a4d46f5f18a36186db0967640478dd88bd961f9cf3abb027"
+    },
+    {
+      "path": "source/boot.py",
+      "bytes": 589,
+      "sha256": "ed9678ad7f89b92815e0d2dcdeaa459b2b47b95b26eb76b83825dfa9532e251b"
+    },
+    {
+      "path": "source/build.py",
+      "bytes": 4570,
+      "sha256": "04b97fb26bb44cb3ec65b06a1aa5b827cbc9fe84c954bb30200bf8d1aff56543"
+    },
+    {
+      "path": "source/deep/bibliography.json",
+      "bytes": 49486,
+      "sha256": "10ee1c7339a9a561939011a36d0f66fa81106ebb7f2401f31c234e6e765e6833"
+    },
+    {
+      "path": "source/deep/front.json",
+      "bytes": 2174,
+      "sha256": "4aa1e6e898efecdac2c64146e88d98c1519cc018ed49988f22893ea4dc2a8d19"
+    },
+    {
+      "path": "source/deep/lens.json",
+      "bytes": 12532,
+      "sha256": "70be5aac3eae5565859610a2090713b18c720e7421801162816b6174868afe90"
+    },
+    {
+      "path": "source/deep/pagination.json",
+      "bytes": 344,
+      "sha256": "d97022fc7415ce1e3397ea0276c1d02591f9774149c42343a71113e44911036e"
+    },
+    {
+      "path": "source/deep/pairs",
+      "bytes": 27368,
+      "sha256": "b1d497454ec18867f1e1d25240c88fbd2c002efffc0246a63f6d7cd8727f04d0"
+    },
+    {
+      "path": "source/deep/records.json",
+      "bytes": 5641,
+      "sha256": "e2a31ebb41d2a6e9c6221c7b4e2ce89a9bfd634c8797481f0312e16c8eec2a20"
+    },
+    {
+      "path": "source/deep/routes.json",
+      "bytes": 1236,
+      "sha256": "58eed2fce9732678f06cd6ac7543b6ad865a28dd31e3fc49681bb332b14e6ab8"
+    },
+    {
+      "path": "source/editions.py",
+      "bytes": 2234,
+      "sha256": "98a2f447b17a1154ce0bb411b82af5b6d94b4f3066c84542f8719df7893a8514"
+    },
+    {
+      "path": "source/essays.py",
+      "bytes": 9817,
+      "sha256": "0728b6a9d3b189bd36d637094d11a17249a0fc6edf2062eaf481ea6a4619b509"
+    },
+    {
+      "path": "source/extras/experiments.html",
+      "bytes": 16905,
+      "sha256": "75c56ed59d555f347dfaf2180046642c98fe5b369badfde8bc6130599fb4d276"
+    },
+    {
+      "path": "source/extras/verify.cjs",
+      "bytes": 1691,
+      "sha256": "97f307cfa9ff3a58d4ae28bfea44c676c0b6215ec08cf77755413fe4c62227d8"
+    },
+    {
+      "path": "source/flow.py",
+      "bytes": 6885,
+      "sha256": "689c21f78b24b62a7da80d2f49900843434dfec4678c73a1525abb919d331151"
+    },
+    {
+      "path": "source/fontprep.py",
+      "bytes": 1431,
+      "sha256": "fd6171412d286d2826e45b483b4980a9318f04b2a59e44a191a45ae2e33c9739"
+    },
+    {
+      "path": "source/layouts.py",
+      "bytes": 5800,
+      "sha256": "b2486f145e4afbdcc15716ef4c928cff714b59fe90539611ff83cf7d8f566dcc"
+    },
+    {
+      "path": "source/lens.py",
+      "bytes": 973,
+      "sha256": "e87a48c53440722cf7a0d318fb73ed5a6bc0105973b116522db94f47b052681a"
+    },
+    {
+      "path": "source/plan.py",
+      "bytes": 621,
+      "sha256": "9e67fa30f78a8d8f6c6d81336cd84bb21bec12f11efb2c4ad786f4d4e291ff00"
+    },
+    {
+      "path": "source/plates.py",
+      "bytes": 7493,
+      "sha256": "d41b6c051e64b597117cb3cff3cd27787126234a385410f6d12e699a641605c3"
+    },
+    {
+      "path": "source/printrefs.py",
+      "bytes": 4108,
+      "sha256": "7a2a94598ca264d4d5fbb7f15a06b77898b0fa650d1063073ee43a659cb91205"
+    },
+    {
+      "path": "source/reader.md",
+      "bytes": 479296,
+      "sha256": "562c37d3bf23dc5e7acb1c4538ece6f9535e1535bc23b616aeed2fbc1b2f34a7"
+    },
+    {
+      "path": "source/requirements.txt",
+      "bytes": 34,
+      "sha256": "dca155fa5030602c58b1fadf22774bf6f30c9afc9de3a0bbda64b7b6b7467867"
+    },
+    {
+      "path": "source/resources.py",
+      "bytes": 1014,
+      "sha256": "3ea3d12fcb2ea791a43171c3bb9d91cf31b520026e4145342e1c3f3a4bc79af3"
+    },
+    {
+      "path": "source/sample.py",
+      "bytes": 13325,
+      "sha256": "507e07a8450e26a4ae7b64337e349b059687ff46beda33b3a8008a0e170973c3"
+    },
+    {
+      "path": "source/style.json",
+      "bytes": 214,
+      "sha256": "4d69d1caa5a022a777711ea276f6e08d4b109cb93e49e981d52ec142c89259cb"
+    },
+    {
+      "path": "source/typebook.py",
+      "bytes": 7320,
+      "sha256": "18e76f9760f37e022993d8d94ad43d74112777f2adda7c4580001305823cc4e8"
+    },
+    {
+      "path": "source/units.py",
+      "bytes": 337,
+      "sha256": "596d262e91764f927766269e88da9898bce2094c05b4123e93daf1e551396d46"
+    },
+    {
+      "path": "source/whole.py",
+      "bytes": 4195,
+      "sha256": "3248998bb222a440e703108c9902d2ed2f44a72266497f41aa0e91178351a9b6"
+    }
+  ]
+}

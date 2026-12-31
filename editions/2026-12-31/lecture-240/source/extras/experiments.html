@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none';form-action 'none'">
+<title>开源通识读本 · 换个条件，再算一遍</title>
+<style>
+:root{--ink:#16385c;--text:#262d32;--red:#973a26;--line:#cbd2d4;--pale:#edf2f6;--gray:#546471;--paper:#faf7ee;--serif:'Source Han Serif SC','Noto Serif CJK SC','Songti SC','SimSun',serif}
+*{box-sizing:border-box}
+body{margin:0 auto;color:var(--text);font:16px/1.78 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;max-width:1200px;padding:25px clamp(16px,4vw,58px) 25px}body:before{content:"";position:absolute;top:0;left:0;right:0;background:var(--ink);height:5px}
+header,.line,footer,.item{display:flex;justify-content:space-between;align-items:center;gap:14px}
+header{color:var(--ink);margin:0 0 16px}.name{font:700 22px var(--serif);letter-spacing:1px}
+small,footer,.note{color:var(--gray);font-size:13px}header small{letter-spacing:.08em}
+button,input{font:inherit;color:var(--ink);cursor:pointer}
+button{border:1px solid var(--line);background:white;padding:6px 13px;border-radius:3px;font-size:14px;min-height:38px}
+button:hover,button:focus{background:#edf2f6}button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);margin-bottom:24px;gap:12px}
+nav button{background:white;text-align:left;padding:10px 0 9px;border:0;border-bottom:3px solid transparent;font-size:16px;font-weight:600;border-radius:0;line-height:1.5}
+nav button small,nav button span{display:block}nav button small{font-weight:400;font-size:12px;margin-bottom:2px}
+nav button[aria-current=true]{color:var(--red);border-color:var(--red)}
+nav button[aria-current=true] small{color:var(--red)}
+h1{font:700 clamp(23px,2.8vw,33px)/1.4 var(--serif);color:var(--ink);margin:8px 0}
+#kicker{font-size:13px;letter-spacing:.12em;color:var(--red);font-weight:bold}
+p{margin:.35em 0}.intro{max-width:55em;font:17px/1.8 var(--serif);margin-bottom:22px}
+.work{display:grid;grid-template-columns:minmax(280px, .87fr) minmax(0,1.44fr);gap:clamp(22px,3vw,45px);align-items:start}
+form{padding:16px 20px 17px;background:var(--paper);border-top:2px solid var(--red);font-size:15px;min-width:0}
+form label{display:block;margin:0 0 13px}form .line{gap:4px}
+form b{font-family:Georgia,serif;font-size:20px;color:var(--red);font-weight:500;white-space:nowrap}
+input[type=range]{width:100%;margin:4px 0 0;accent-color:var(--red);display:block;min-height:20px}
+form .note{border-top:1px solid #ddd5c6;padding-top:10px;margin-top:5px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.actions button:first-child{background:var(--ink);color:white;border-color:var(--ink)}
+article{border-top:2px solid var(--ink);min-width:0;padding-top:7px}
+table{border-collapse:collapse;width:100%;text-align:right;margin:5px 0 13px;font-variant-numeric:tabular-nums;line-height:1.5}
+td,th{padding:9px 8px;border-bottom:1px solid var(--line);font-size:15px}
+th:first-child{text-align:left}
+thead,thead th{background:var(--pale);font-size:14px;font-weight:600;color:var(--ink)}
+tbody th{font-weight:400}
+.cell, .hot{color:var(--red);font-weight:700}
+.cell{background:var(--paper)}
+h2{font-size:18px;line-height:1.55;color:var(--ink);margin:6px 0 10px}#end h2{margin-top:17px;margin-bottom:5px}
+.bar{height:13px;background:var(--pale);margin:2px 0 9px;position:relative}
+.bar i{background:var(--ink);display:block;height:100%;position:absolute}
+.bar i.second{background:var(--red)}
+.item{font-size:14px;font-weight:500;gap:6px}.item span:first-child{color:var(--gray)}
+#answer{font:700 19px/1.65 var(--serif);color:var(--ink);margin:16px 0 4px}
+#why{font:16px/1.8 var(--serif)}
+#end{margin:21px 0 20px;padding:12px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:34px}
+#end h2{font-size:15px;color:var(--red);margin:0 0 3px}
+#end p{font:16px/1.8 var(--serif)}
+footer{padding-top:11px;border-top:1px solid var(--line)}footer button{white-space:nowrap}
+@media(max-width:780px){.work,#end{grid-template-columns:1fr;gap:18px}nav{grid-template-columns:1fr 1fr;gap:0 14px;margin-bottom:17px}nav button{font-size:15px;padding:8px 0}header small{font-size:12px;letter-spacing:0}.name{font-size:18px}.intro{font-size:16px}td,th,thead th{font-size:13px;padding:8px 4px}footer{flex-wrap:wrap}.work>*{width:100%}#end p{font-size:15px}}
+@media(max-width:425px){body{padding-top:17px}.name{font-size:17px}header{gap:5px;margin-bottom:10px}header small{font-size:11px}nav button{font-size:14px}.item{font-size:13px}form{padding:13px}.note{font-size:12px}h1{font-size:22px}}
+@media print{body{padding:5px;font-size:12px}nav,.actions,footer button,input[type=range]{display:none}.work{grid-template-columns:.85fr 1.4fr;gap:13px}#end{grid-template-columns:1fr 1fr}form,.bar,.bar i,.cell,thead,thead th{-webkit-print-color-adjust:exact;print-color-adjust:exact}h1{font-size:21px}td,th,thead th,.item{font-size:11px!important}form{font-size:12px;padding:7px}#answer,#why,#end p,.intro{font-size:14px}h2{font-size:15px}.bar{height:9px}}
+</style>
+<header><div class="name">开源通识读本</div><small>讲读版　／　随书试算</small></header>
+<nav aria-label="选择一项试算" id="tabs"></nav>
+<main>
+<div id="kicker"></div><h1 id="title"></h1><p class="intro" id="intro"></p>
+<div class="work">
+<form onsubmit="return false"><div id="controls"></div><div class="note" id="hint"></div><div class="actions"><button type="button" id="toggle"></button><button type="button" id="reset">恢复书中设定</button></div></form>
+<article><div id="graphic"></div><div aria-live="polite" aria-atomic="true"><p id="answer"></p><p id="why"></p></div></article>
+</div>
+<div id="end"><section><h2>怎么算</h2><p id="method"></p></section><section><h2>带回现场的问题</h2><p id="real"></p></section></div>
+</main>
+<footer><span>四组数字均为教学假设。离线使用，调整仅在当前页面生效。</span><button id="print">打印本次试算</button></footer>
+<noscript>请在允许本地脚本的浏览器中打开。本页不需要连接网络。</noscript>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const cases=[
+{
+id:'合作',part:'对读三',page:'78—79',tab:'名次与合作',title:'两张相同的排行榜，两个不同的世界',
+intro:'甲地的人做了六次工作，乙地的人做了四次。按项目所在地统计，还是六次和四次。仅凭这两列合计，能知道有多少次工作跨过了两地的边界吗？',
+config:[['甲地的人参加乙地项目',0,4,1,0,' 次']],
+hint:'总数固定。如果甲地多帮乙地一次，乙地就得多帮甲地一次。试着把滑块移到最右边。',other:'看跨地最多的情形',alt:[4],
+method:'先填甲地参加乙地的次数，再用每行、每列的合计反推余下三格。表中两格浅色底的次数之和，就是跨地工作次数。',
+real:'真实项目有多国共同主持的情形，工作也有轻重。若想弄清谁参与了关键设计，还要看设计的提议、试验和评议记录。书中第 73、76 页可对照阅读。'
+},
+{
+id:'工时',part:'对读四',page:'100—101',tab:'投入与回报',title:'要等到第几次更新，今天多花的工夫才有回报？',
+intro:'企业可以自己维护，也可以多花一些工夫，请原项目一同维护。两种办法都能按期交货。假定等候评议时仍须自己维护，合同还剩多少次有关的更新，才值得现在多做这份工作？',
+config:[['额外投入',0,96,4,40,' 工时'],['每次自行维护',1,20,1,12,' 工时'],['采纳后每次检验',0,20,1,4,' 工时'],['等候期间的更新次数',0,8,1,0,' 次'],['合同期内总更新次数',1,20,1,6,' 次']],
+hint:'总次数包括等候期间的更新。横条只计两种办法各自新增的工时，省去相同的初次开发成本。',other:'试算书中延迟情形',alt:[40,12,4,2,6],
+method:'共同维护的工时，等于额外投入，加上评议期间自行维护的工时，再加上采纳以后的检验工时。恰好持平时还没有节省。',
+real:'若省下的时间正好属于交货前最忙的工程师，同样八个工时会值多少钱？项目也可能不采纳，投入可能惠及别家。这张账只回答本企业的工时问题。'
+},
+{
+id:'推广',part:'对读八',page:'192—193',tab:'试点与推广',title:'两地都占优，合起来怎么落后了？',
+intro:'近处传送容易，远处传送难。两种办法在近处和远处各试了一批，原设定中每一处都是第一种的按时送达率高，合计却是第二种高。如果明年用在相同的一批业务上，该选哪一种？',
+config:[['未来业务中近处所占比例',0,100,5,50,'%'],['第二种在远处按时送达',0,10,1,5,' / 10']],
+hint:'第一个滑块给两种办法分派相同的远近任务。第二个滑块改变远处那十次试验的结果，原表也跟着变。',other:'远处再成功两次',alt:[50,7],
+method:'把各自近处的成功率乘以相同的近处占比，再加上远处的成功率乘以相同的远处占比。两种办法在原试验中，近处的任务分别只有一成和多达九成。',
+real:'甲地第一种、乙地第二种都只试了十次。要不要再试？书中第 189 页讨论合作进展，第 194 页讨论哪些条件适合共同约定。这里没有计算抽样误差。'
+},
+{
+id:'回访',part:'对读九',page:'216—217',tab:'成长与回访',title:'没有回信的同学，能改变结论吗？',
+intro:'两班各有一百名毕业生。来信的同学中，甲班四成、乙班三成主持过新工作。可起初甲班只收回六十份，乙班收回九十份。再联系几位同学，能看出这个判断究竟有多稳吗？',
+config:[['甲班新回信，主持过',0,40,1,0,' 人'],['甲班新回信，未主持过',0,40,1,0,' 人'],['乙班新回信，主持过',0,10,1,0,' 人'],['乙班新回信，未主持过',0,10,1,0,' 人']],
+hint:'同班两项合计不能超过未回信数。若一项滑不动，先调低同班另一项。横条从已知主持过的人数画到全班可能达到的最多人数。',other:'按书中设想再收十四封',alt:[4,0,0,10],
+method:'把已确认主持过的人全算上，得到下限。再把还没回信的人全部计入，得到上限。横轴统一从零到一百。两端相同时，用细线标出确定人数。',
+real:'哪怕人人都回信，两班入学前的经历和后来的机会也可能不同。要判断学校做对了什么，可以请毕业生回忆第一次自己拿主意的情形。参看第 32、33 页。'
+}
+];
+</script>
+<script>
+const fmt=x=>String(Math.round(x*100)/100);
+function table(head,rows){
+ return '<table><thead><tr>'+head.map(c=>'<th scope="col">'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr><th scope="row">'+row[0]+'</th>'+row.slice(1).map(c=>typeof c==='object'?'<td class="cell">'+c[0]+'</td>':'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+}
+function bar(name,value,width,left=0,hot=false){
+ return '<div class="item"><span>'+name+'</span><b>'+value+'</b></div><div class="bar" aria-hidden="true"><i class="'+(hot?'second':'')+'" style="width:'+width+'%;left:'+Math.min(99.5,left)+'%;'+(width===0&&left?'min-width:2px;':'')+'"></i></div>';
+}
+function calc(i,v){
+ let graph='',answer='',why='';
+ if(i===0){
+  const [a]=v,n=2*a;
+  graph='<h2>十次工作分别做在哪里？</h2>'+table(['参加者','甲地项目','乙地项目','合计'],[['甲地',6-a,[a],6],['乙地',[a],4-a,4],['合计',6,4,10]])+bar('本地工作',10-n+' 次',(10-n)*10)+bar('跨地工作',n+' 次',n*10,0,true);
+  answer=n===0?'两地都很忙，却没有一次跨地工作。':n===8?'十次工作，八次跨地。两张排行仍然没变。':'十次工作中，已有'+n+'次跨地。';
+  why='按人算，按项目算，都是甲地六次、乙地四次。仅知道两边的合计，跨地工作可能少到零次，也可能多到八次。';
+ }
+ if(i===1){
+  const [f,u,c,w,t]=v,m=Math.min(t,w),solo=u*t,share=f+m*u+(t-m)*c,max=Math.max(solo,share),gain=solo-share;
+  const first=u>c?w+Math.floor(f/(u-c))+1:null;
+  graph='<h2>到合同期满，两边各用了多少工时？</h2>'+bar('自行维护',solo+' 工时',solo/max*100)+bar('共同维护',share+' 工时',share/max*100,0,true)+table(['办法','前期','等候的 '+m+' 次','其余 '+(t-m)+' 次','合计'],[['自行维护',0,m*u,(t-m)*u,solo],['共同维护',f,m*u,(t-m)*c,share]]);
+  answer=gain===0?'两种办法在合同期内耗用的工时相同。':'合同期内，共同维护'+(gain>0?'节省了':'多用了')+Math.abs(gain)+' 个工时。';
+  why=first?'采纳以后，每次节省 '+(u-c)+' 个工时。计入等候的 '+w+' 次更新，累计工时要到第 '+first+' 次更新才会更少。'+(first>t?'本期合同赶不上。':'本期合同来得及。'):'按现在的设定，采纳以后每次检验的工时'+(c===u?'和单独维护一样多':'比单独维护还多')+'。即使再更新许多次，也省不下工时。';
+ }
+ if(i===2){
+  const [p,x]=v,a=(100*p+(100-p)*60)/100,b=(90*p+(100-p)*10*x)/100;
+  graph='<h2>原试验的分配与按时送达次数</h2>'+table(['办法','甲地近处','乙地远处','两地合计'],[['第一种','10 / 10','54 / 90','64 / 100'],['第二种','81 / 90',x+' / 10',(81+x)+' / 100']])+
+  '<h2>按同一批业务估算，近处占 '+p+'%</h2>'+bar('第一种',fmt(a)+'%',a)+bar('第二种',fmt(b)+'%',b,0,true);
+  answer=a===b?'换成相同的远近比例，两种办法恰好打平。':(a>b?'第一种':'第二种')+'的预计按时送达率高出 '+fmt(Math.abs(a-b))+' 个百分点。';
+  const remote=x<6?'第一种在远处也占优。':x===6?'远处两种办法持平。':'第二种在远处占优。如果近处比例高于 '+fmt(100*(x-6)/(x-5))+'%，第一种才会在共同的任务组合里领先。';
+  why='第一种在近处占优，'+remote+'原试验里，第二种接到的近处任务多得多，直接合计就把这份便利也算到了它头上。';
+ }
+ if(i===3){
+  const [ap,an,bp,bn]=v;
+  const a=24+ap,ma=40-ap-an,b=27+bp,mb=10-bp-bn,ua=a+ma,ub=b+mb;
+  graph='<h2>从回信人看全班</h2>'+table(['班级','收到回信','主持过','回信中占比'],[['甲班',100-ma,a,fmt(a/(100-ma)*100)+'%'],['乙班',100-mb,b,fmt(b/(100-mb)*100)+'%']])+
+  '<h2>全班主持过新工作的人数范围</h2>'+bar('甲班',ma?a+' 至 '+ua+' 人':a+' 人',ma,a)+bar('乙班',mb?b+' 至 '+ub+' 人':b+' 人',mb,b,true);
+  answer=a>ub?'甲班人数已经确定更多。':b>ua?'乙班人数已经确定更多。':a===ua&&a===ub&&a===b?'两班人数确定相等。':a===ub?'甲班至少和乙班一样多。':b===ua?'乙班至少和甲班一样多。':'只看现有回信，还不能给两个班排出先后。';
+  why='目前确知甲班有 '+a+' 人，乙班有 '+b+' 人。'+((ma+mb)?'两班还分别有 '+ma+' 人和 '+mb+' 人没有回信。请把甲班的下限和乙班的上限比一比，再反过来比一次。':'所有同学都回了信。这里数出了人数，造成差别的原因还要另作调查。');
+ }
+ return {graph,answer,why};
+}
+let active=0;
+let values=cases.map(c=>c.config.map(d=>d[4]));
+function refresh(){
+ const c=cases[active],v=values[active];
+ v.forEach((n,j)=>{
+  $('slider'+j).max=active===3?(j<2?40:10)-v[j^1]:c.config[j][2];
+  $('slider'+j).value=n;
+  $('slider'+j).setAttribute('aria-valuetext',n+c.config[j][5]);
+  $('num'+j).textContent=n+c.config[j][5];
+ });
+ const result=calc(active,v);
+ $('graphic').innerHTML=result.graph;
+ $('answer').textContent=result.answer;
+ $('why').textContent=result.why;
+}
+function openCase(n){
+ active=n;
+ const c=cases[n];
+ cases.forEach((a,j)=>$('tab'+j).setAttribute('aria-current',String(j===n)));
+ $('kicker').textContent=c.part+'　·　书内第 '+c.page+' 页';
+ for(const id of ['title','intro','hint','method','real'])$(id).textContent=c[id];
+ $('controls').innerHTML=c.config.map(([name,min,max,step],i)=>'<label for="slider'+i+'"><span class="line"><span>'+name+'</span><b id="num'+i+'"></b></span><input id="slider'+i+'" type="range" aria-label="'+name+'" min="'+min+'" max="'+max+'" step="'+step+'"></label>').join('');
+ c.config.forEach((d,i)=>{$('slider'+i).oninput=e=>{values[n][i]=Number(e.target.value);refresh()}});
+ $('toggle').textContent=c.other;
+ $('toggle').onclick=()=>{values[n]=c.alt.slice();refresh()};
+ $('reset').onclick=()=>{values[n]=c.config.map(d=>d[4]);refresh()};
+ refresh();
+}
+$('tabs').innerHTML=cases.map((c,i)=>'<button id="tab'+i+'"><small>'+c.part+'　'+c.page+'</small><span>'+c.tab+'</span></button>').join('');
+cases.forEach((c,i)=>$('tab'+i).onclick=()=>openCase(i));
+$('print').onclick=()=>window.print();
+openCase(0);
+</script></html>
