@@ -1,6 +1,6 @@
 # 《开源通识读本》基金会版协作说明
 
-先读[编写宪法](docs/constitution.md)、[基金会需求](docs/foundation-brief.md)和[本轮编写基线](docs/writing-baseline.md)。第一章以[2026 年 12 月 28 日单行样章](editions/2026-12-28/chapter-01/README.md)为准。卷首和第二、三章仍可对照[卷首与第一篇验收稿](editions/2026-12-28/front-part-01/README.md)，引用时区分两版页码。先对照[前言](editions/2026-12-28/front-part-01/full.md#piii)和[目录](editions/2026-12-28/front-part-01/full.md#pvi)，再查[六章十八讲分工](workbench/next-six.md)与[已讲概念和学理](workbench/first-part-index.md)。
+先读[编写宪法](docs/constitution.md)、[基金会需求](docs/foundation-brief.md)和[本轮编写基线](docs/writing-baseline.md)。第一章以[2026 年 12 月 28 日修订单行样章，第 2—18 页](editions/2026-12-28/chapter-01-v2/README.md)为准。卷首和第二、三章仍可对照[卷首与第一篇验收稿](editions/2026-12-28/front-part-01/README.md)，引用时区分两版页码。先对照[前言](editions/2026-12-28/front-part-01/full.md#piii)和[目录](editions/2026-12-28/front-part-01/full.md#pvi)，再查[六章十八讲分工](workbench/next-six.md)与[已讲概念和学理](workbench/first-part-index.md)。
 
 第四至九章沿用三篇九章二十七讲的编排。后两篇目录为拟定篇目。早期[主张](book/claims.md)、[三级目录](book/outline.md)及[工作本](workbench/README.md)保留论证和审读记录。旧节号、固定目数、双面定额和页数不沿用。
 
