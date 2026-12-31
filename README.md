@@ -16,6 +16,8 @@
 
 后续编写和校对统一采用 v1.1 的卷首、三篇正文、结语和书末资料。第一章第 3—19 页沿用精修验收样章。[132 项修改记录](editions/2026-12-29/full-v1.1/changes.md)　·　[编写宪法](docs/constitution.md)　·　[编写基线](docs/writing-baseline.md)
 
+**独立编写参考**　[章前专家意见逐项核对](editions/2026-12-29/front-review-v1/README.md)　·　[三篇二十七讲阅读指引](editions/2026-12-29/front-review-v1/reading-guide.md)。这两项材料单独保存，验收原文不变。
+
 ---
 
 ## 历史单行稿　·　2026 年 12 月 29 日验收
