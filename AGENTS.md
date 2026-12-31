@@ -1,8 +1,10 @@
 # 《开源通识读本》基金会版协作说明
 
-先读[编写宪法](docs/constitution.md)、[基金会需求](docs/foundation-brief.md)和[编写基线](docs/writing-baseline.md)。**现行底本为 2026 年 12 月 29 日验收的[全书评审稿 v1.2](editions/2026-12-29/full-v1.2/README.md)**，共 169 页，含封面、卷首 i—viii 页、正文及书末第 1—160 页。后续修订取用本版[验收原件](editions/2026-12-29/full-v1.2/original/)，对照[逐页全文](editions/2026-12-29/full-v1.2/full.md)、[变更记录](editions/2026-12-29/full-v1.2/changes.md)和[版本清单](editions/2026-12-29/full-v1.2/edition.json)。制版前依[复原说明](editions/2026-12-29/full-v1.2/README.md)校验原件。本版取代 v1.1 及此前的单行稿和历史合卷。
+先读[编写宪法](docs/constitution.md)、[基金会需求](docs/foundation-brief.md)和[编写基线](docs/writing-baseline.md)。**下一轮全书评审统一采用 2026 年 12 月 30 日的[全书精修合订评审稿 v1.4](editions/2026-12-30/full-v1.4/README.md)**。全书 176 页，含封面、卷首 i—vi 页、正文及书末第 1—169 页。
 
-依次核对[自序](editions/2026-12-29/full-v1.2/full.md#pi)、[前言](editions/2026-12-29/full-v1.2/full.md#piii)、[目录](editions/2026-12-29/full-v1.2/full.md#pvi)和[写给读者](editions/2026-12-29/full-v1.2/full.md#pviii)。[第一章第 3—19 页](editions/2026-12-29/full-v1.2/full.md#p3)为精修样章。三篇九章二十七讲均已收入全书，参见[概念与学理索引](editions/2026-12-29/full-v1.2/full.md#p158)。早期[主张](book/claims.md)、[三级目录](book/outline.md)及[工作本](workbench/README.md)保留论证和审读记录。历史版本页码和分册导读不自动并回现稿。编写、润色与对照时参看 [COSP 中文通识写作与润色](.agents/skills/cosp-chinese-writing/SKILL.md)。
+修订从[全书清稿](editions/2026-12-30/full-v1.4/full.md)出发，按印刷页码核对[评审 PDF](editions/2026-12-30/full-v1.4/COSP-20261230-v1.4.pdf)、[统稿对照](editions/2026-12-30/full-v1.4/changes.md)和[版本清单](editions/2026-12-30/full-v1.4/edition.json)。制版或校订原 PDF 时，依[复原说明](editions/2026-12-30/full-v1.4/README.md#restore)取得并校验交付原件。对照用的修改前底稿、历史合卷和单行稿仅供回查。新稿另存，保留本轮基线。
+
+本版暂撤自序。依次核对[前言](editions/2026-12-30/full-v1.4/full.md#pi)、[目录](editions/2026-12-30/full-v1.4/full.md#piv)和[写给读者](editions/2026-12-30/full-v1.4/full.md#pvi)。[第一章第 3—20 页](editions/2026-12-30/full-v1.4/full.md#p3)为精修样章。全书三篇九章二十七讲，参见[结语](editions/2026-12-30/full-v1.4/full.md#p159)、[参考文献](editions/2026-12-30/full-v1.4/full.md#p160)和[概念与学理索引](editions/2026-12-30/full-v1.4/full.md#p167)。早期[主张](book/claims.md)、[三级目录](book/outline.md)及[工作本](workbench/README.md)保留论证和审读记录。历史版本页码和分册导读不自动并回现稿。编写、润色与对照时参看 [COSP 中文通识写作与润色](.agents/skills/cosp-chinese-writing/SKILL.md)。
 
 - 用战略主张统领知识体系，让知识成为读者形成判断的依据。先按[章稿工作单](docs/templates/chapter.md)确定本篇、本章和三讲的关系，再组织材料。面向没有技术背景的决策者，保留有力的原句和必要的事实关系。
 - 优先吸收专家主张。只用专家给定的案例或沿原案例核实的延伸。没有材料先留待核项。讲话、政策、事实与编者推论分开，书目统一收入书末附录。

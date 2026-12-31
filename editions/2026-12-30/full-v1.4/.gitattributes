@@ -1,0 +1,3 @@
+# 归档文件按交付字节校验，检出时保留各自的换行符。
+* -text
+*.csv whitespace=cr-at-eol

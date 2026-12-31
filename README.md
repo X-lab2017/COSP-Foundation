@@ -1,22 +1,24 @@
 # 开源通识读本　开源的价值、战略与产业实践
 
-## 全书评审稿 v1.2　·　2026 年 12 月 29 日验收
+## 全书精修合订评审稿 v1.4　·　2026 年 12 月 30 日
 
-**三篇九章二十七讲　·　169 页**　 [全书 PDF](editions/2026-12-29/full-v1.2/COSP-20261229-v1.2.pdf)　·　[逐页全文](editions/2026-12-29/full-v1.2/full.md)　·　[修订记录](editions/2026-12-29/full-v1.2/changes.md)　·　[版本说明与验收原件](editions/2026-12-29/full-v1.2/README.md)
+**下一轮全书评审基线　·　三篇九章二十七讲　·　176 页**
 
-[自序](editions/2026-12-29/full-v1.2/full.md#pi)　·　[前言](editions/2026-12-29/full-v1.2/full.md#piii)　·　[目录](editions/2026-12-29/full-v1.2/full.md#pvi)　·　[写给读者](editions/2026-12-29/full-v1.2/full.md#pviii)　·　[结语](editions/2026-12-29/full-v1.2/full.md#p152)　·　[参考文献](editions/2026-12-29/full-v1.2/full.md#p153)　·　[概念与学理索引](editions/2026-12-29/full-v1.2/full.md#p158)
+[全书 PDF](editions/2026-12-30/full-v1.4/COSP-20261230-v1.4.pdf)　·　[全书清稿](editions/2026-12-30/full-v1.4/full.md)　·　[80 处统稿对照](editions/2026-12-30/full-v1.4/changes.md)　·　[离线对照包](editions/2026-12-30/full-v1.4/COSP-20261230-v1.4-review.zip)　·　[版本说明与交付原件](editions/2026-12-30/full-v1.4/README.md)
+
+[前言](editions/2026-12-30/full-v1.4/full.md#pi)　·　[目录](editions/2026-12-30/full-v1.4/full.md#piv)　·　[写给读者](editions/2026-12-30/full-v1.4/full.md#pvi)　·　[结语](editions/2026-12-30/full-v1.4/full.md#p159)　·　[参考文献](editions/2026-12-30/full-v1.4/full.md#p160)　·　[概念与学理索引](editions/2026-12-30/full-v1.4/full.md#p167)
 
 | 篇目 | 印刷页 | 逐章阅读 |
 | --- | --- | --- |
-| [第一篇　国家战略](editions/2026-12-29/full-v1.2/full.md#p1) | 1—54 | [第一章　自主创新](editions/2026-12-29/full-v1.2/full.md#p3) · [第二章　持续供给](editions/2026-12-29/full-v1.2/full.md#p20) · [第三章　国际竞争力](editions/2026-12-29/full-v1.2/full.md#p37) |
-| [第二篇　企业与产业](editions/2026-12-29/full-v1.2/full.md#p55) | 55—101 | [第四章　技术选择权](editions/2026-12-29/full-v1.2/full.md#p57) · [第五章　市场与回报](editions/2026-12-29/full-v1.2/full.md#p72) · [第六章　自主创新能力](editions/2026-12-29/full-v1.2/full.md#p87) |
-| [第三篇　中国实践与共同治理](editions/2026-12-29/full-v1.2/full.md#p102) | 102—151 | [第七章　跨企业互信](editions/2026-12-29/full-v1.2/full.md#p104) · [第八章　规模应用](editions/2026-12-29/full-v1.2/full.md#p120) · [第九章　生态持续发展](editions/2026-12-29/full-v1.2/full.md#p136) |
+| [第一篇　国家战略](editions/2026-12-30/full-v1.4/full.md#p1) | 1—55 | [第一章　自主创新](editions/2026-12-30/full-v1.4/full.md#p3) · [第二章　持续供给](editions/2026-12-30/full-v1.4/full.md#p21) · [第三章　国际竞争力](editions/2026-12-30/full-v1.4/full.md#p38) |
+| [第二篇　企业与产业](editions/2026-12-30/full-v1.4/full.md#p56) | 56—102 | [第四章　技术自主权](editions/2026-12-30/full-v1.4/full.md#p58) · [第五章　生态与回报](editions/2026-12-30/full-v1.4/full.md#p73) · [第六章　企业创新能力](editions/2026-12-30/full-v1.4/full.md#p88) |
+| [第三篇　中国实践与共同治理](editions/2026-12-30/full-v1.4/full.md#p103) | 103—158 | [第七章　跨企业互信](editions/2026-12-30/full-v1.4/full.md#p105) · [第八章　规模应用](editions/2026-12-30/full-v1.4/full.md#p122) · [第九章　生态的长期运营](editions/2026-12-30/full-v1.4/full.md#p141) |
 
 本书面向党政领导干部、央国企及行业龙头企业决策者。国家为什么要大力发展开源？企业为什么要持续投入开源？为什么需要依托开放原子共建开源生态？三篇从使用者怎样成为创新发起者谈起，写到企业怎样作长远选择、各方怎样把共同事业办下去。
 
-后续编写和校对统一采用 v1.2 的卷首、三篇正文、结语和书末资料。第一章第 3—19 页沿用精修验收样章。[第 82 页校订](editions/2026-12-29/full-v1.2/full.md#p82)　·　[编写宪法](docs/constitution.md)　·　[编写基线](docs/writing-baseline.md)
+评审时请注明 **v1.4、印刷页码和原句**。如涉及本轮统稿，可直接引用 E001 至 E080 的修改编号。本版暂撤自序，保留前言和《写给读者》。[编写基线](docs/writing-baseline.md)　·　[编写宪法](docs/constitution.md)
 
-**上一基线**　[全书准定稿 v1.1 与 132 项修改记录](editions/2026-12-29/full-v1.1/README.md)
+**历次全书归档**　[全书评审稿 v1.2](editions/2026-12-29/full-v1.2/README.md)　·　[全书准定稿 v1.1](editions/2026-12-29/full-v1.1/README.md)
 
 **独立编写参考**　[章前专家意见逐项核对](editions/2026-12-29/front-review-v1/README.md)　·　[三篇二十七讲阅读指引](editions/2026-12-29/front-review-v1/reading-guide.md)。这两项材料按原貌留档，现行文字以全书评审稿为准。
 
@@ -30,7 +32,7 @@
 | [第一章　开源让更多人有能力自主创新](editions/2026-12-29/chapter-01-v3/chapter.md) | 2—18 | [PDF](editions/2026-12-29/chapter-01-v3/COSP-20261229-C01-v3.pdf)　·　[18 处修改](editions/2026-12-29/chapter-01-v3/changes.md) |
 | [第二章　开源支撑自主可控的产业技术体系](editions/2026-12-29/chapter-02-v1/chapter.md) | 19—36 | [PDF](editions/2026-12-29/chapter-02-v1/COSP-20261229-C02-v1.pdf)　·　[24 处修改](editions/2026-12-29/chapter-02-v1/changes.md) |
 
-下列旧稿保留各自的文字和页码，供回查编写过程。全书采用上列 v1.2。
+下列旧稿保留各自的文字和页码，供回查编写过程。下一轮全书评审以首页所列 v1.4 为准。
 
 ## 卷首与第一篇　国家战略　·　统稿精修评审稿（卷首校订）　·　2026 年 12 月 29 日
 
