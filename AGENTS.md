@@ -1,6 +1,6 @@
 # 《开源通识读本》基金会版协作说明
 
-先读[编写宪法](docs/constitution.md)、[基金会需求](docs/foundation-brief.md)和[本轮编写基线](docs/writing-baseline.md)。第一章以[2026 年 12 月 29 日润色验收样章，第 2—18 页](editions/2026-12-29/chapter-01-v3/README.md)为准。卷首及其余各章分别核对最新指定底稿，勿从旧合卷覆盖新稿。编写、润色与对照时参看 [COSP 中文通识写作与润色](.agents/skills/cosp-chinese-writing/SKILL.md)。先对照[前言](editions/2026-12-29/front-part-01-v3/full.md#piii)和[目录](editions/2026-12-29/front-part-01-v3/full.md#pvi)，再查[六章十八讲分工](workbench/next-six.md)与[已讲概念和学理](workbench/first-part-index.md)。
+先读[编写宪法](docs/constitution.md)、[基金会需求](docs/foundation-brief.md)和[本轮编写基线](docs/writing-baseline.md)。第一章以[2026 年 12 月 29 日润色验收样章，第 2—18 页](editions/2026-12-29/chapter-01-v3/README.md)为准。[前言，第 iii—v 页](editions/2026-12-29/preface-v1/README.md)与[第二章，第 19—36 页](editions/2026-12-29/chapter-02-v1/README.md)分别采用已验收的单行稿。卷首其余部分及后续各章分别核对最新指定底稿，勿从旧合卷覆盖新稿。编写、润色与对照时参看 [COSP 中文通识写作与润色](.agents/skills/cosp-chinese-writing/SKILL.md)。先对照[前言](editions/2026-12-29/preface-v1/preface.md#piii)和[目录](editions/2026-12-29/front-part-01-v3/full.md#pvi)，再查[六章十八讲分工](workbench/next-six.md)与[已讲概念和学理](workbench/first-part-index.md)。
 
 第四至九章沿用三篇九章二十七讲的编排。后两篇目录为拟定篇目。早期[主张](book/claims.md)、[三级目录](book/outline.md)及[工作本](workbench/README.md)保留论证和审读记录。旧节号、固定目数、双面定额和页数不沿用。
 

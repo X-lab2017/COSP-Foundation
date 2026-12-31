@@ -1,5 +1,15 @@
 # 开源通识读本　全球视野下的中国开源之路
 
+## 现行单行稿　·　2026 年 12 月 29 日验收
+
+| 部分 | 原书页码 | 阅读与核对 |
+| --- | --- | --- |
+| [前言　让开源成为中国创新的持久力量](editions/2026-12-29/preface-v1/preface.md) | iii—v | [PDF](editions/2026-12-29/preface-v1/COSP-20261229-PRE-v1.pdf)　·　[9 处修改](editions/2026-12-29/preface-v1/changes.md) |
+| [第一章　开源让更多人有能力自主创新](editions/2026-12-29/chapter-01-v3/chapter.md) | 2—18 | [PDF](editions/2026-12-29/chapter-01-v3/COSP-20261229-C01-v3.pdf)　·　[18 处修改](editions/2026-12-29/chapter-01-v3/changes.md) |
+| [第二章　开源支撑自主可控的产业技术体系](editions/2026-12-29/chapter-02-v1/chapter.md) | 19—36 | [PDF](editions/2026-12-29/chapter-02-v1/COSP-20261229-C02-v1.pdf)　·　[24 处修改](editions/2026-12-29/chapter-02-v1/changes.md) |
+
+后续合卷分别采用上列验收稿。历史合卷保存各自的页码与文字。序、前言和《写给读者》分别核对。
+
 ## 卷首与第一篇　国家战略　·　统稿精修评审稿（卷首校订）　·　2026 年 12 月 29 日
 
 [评审 PDF](editions/2026-12-29/front-part-01-v3/COSP-20261229-P01-v3.pdf)　·　[逐页全文](editions/2026-12-29/front-part-01-v3/full.md)　·　[三章九讲](editions/2026-12-29/front-part-01-v3/full.md#pvi)　·　[概念与学理索引](editions/2026-12-29/front-part-01-v3/full.md#p55)　·　[统稿说明](editions/2026-12-29/front-part-01-v3/README.md)

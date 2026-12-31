@@ -2,7 +2,7 @@
 
 **文字规范适用于卷首与三篇九章。后两篇的编写分工见下文。**
 
-2026 年 12 月 29 日　[第一章润色验收稿](../editions/2026-12-29/chapter-01-v3/README.md)　·　[COSP 中文通识写作与润色](../.agents/skills/cosp-chinese-writing/SKILL.md)
+2026 年 12 月 29 日润色验收稿　[前言](../editions/2026-12-29/preface-v1/README.md)　·　[第一章](../editions/2026-12-29/chapter-01-v3/README.md)　·　[第二章](../editions/2026-12-29/chapter-02-v1/README.md)　·　[COSP 中文通识写作与润色](../.agents/skills/cosp-chinese-writing/SKILL.md)
 
 2026 年 12 月 28 日　依据 [卷首与第一篇验收稿](../editions/2026-12-28/front-part-01/README.md)　·　[编写宪法](constitution.md)　·　[基金会需求](foundation-brief.md)
 
@@ -24,7 +24,7 @@
 | 企业与产业 | 哪些技术值得长期投，哪些工作可以共建，哪些本领必须自己掌握？ | 企业愿意投入，还要相信自己的投入在伙伴和利益格局变化后仍能发挥作用。 |
 | 中国实践与共同治理 | 什么值得共同托付，开放原子怎样组织协作，谁来评价长期成效？ | 回到全书开头。今天的共同成果，有没有让更多人获得独立判断、选择伙伴、发起下一次创新的能力？ |
 
-动笔前先读验收稿的[序](../editions/2026-12-28/front-part-01/full.md#pi)、[前言](../editions/2026-12-28/front-part-01/full.md#piii)、[写给读者](../editions/2026-12-28/front-part-01/full.md#pviii)和[阅读指引](../editions/2026-12-28/front-part-01/full.md#pix)。前言第 iv 页交代企业为什么投入，第 v 页交代哪些事适合共同托付。合稿时从前言一路读到章末，检查承诺读者要讲的道理有没有讲到。
+动笔前先读验收稿的[序](../editions/2026-12-28/front-part-01/full.md#pi)、[前言](../editions/2026-12-29/preface-v1/preface.md#piii)、[写给读者](../editions/2026-12-28/front-part-01/full.md#pviii)和[阅读指引](../editions/2026-12-28/front-part-01/full.md#pix)。前言第 iv 页交代企业为什么投入，第 v 页交代哪些事适合共同托付。合稿时从前言一路读到章末，检查承诺读者要讲的道理有没有讲到。
 
 三篇九章本有自己的任务。先从《顶层设计》相应篇章、现有[全书主张](../book/claims.md)、[知识设计](../workbench/README.md)中找论证，再回看五篇十六章本的成熟文字。第一篇第 1—28 页所依据的《顶层设计》重点在第 13—48 页。后两篇照此办法回到各自的论述，不搬入旧版章次、术语清单和图表配额。
 

@@ -1,0 +1,65 @@
+{
+  "edition": "COSP-20261229-PRE-v1",
+  "title": "开源通识读本",
+  "variant": "三篇九章本 · 卷首 · 前言　让开源成为中国创新的持久力量",
+  "date": "2026-12-29",
+  "status": "前言文字润色验收稿",
+  "file": "COSP-20261229-PRE-v1.pdf",
+  "pages": 3,
+  "folios": [
+    "iii",
+    "v"
+  ],
+  "sha256": "afcff051f4b4a1efcc270c8b3928ef806c3ea5d63d51f127684380b3b2323400",
+  "bytes": 1459134,
+  "text": "preface.md",
+  "text_sha256": "3d64030747e8e4254f4dd3ef1982f989ee91d604ec81105587c8745e0a689d6a",
+  "data": "pages.json",
+  "data_sha256": "5ce7a4abc72cadc66942471951c4b47ddc765f52c4cb3e9fe25670b806150d7d",
+  "counts": {
+    "title": 1,
+    "section": 3,
+    "signature": 1
+  },
+  "bookmarks": [
+    {
+      "level": 1,
+      "title": "前言　让开源成为中国创新的持久力量",
+      "pdf_page": 1,
+      "folio": "iii"
+    },
+    {
+      "level": 2,
+      "title": "一、从国家创新体系看开源",
+      "pdf_page": 1,
+      "folio": "iii"
+    },
+    {
+      "level": 2,
+      "title": "二、从企业的长远利益看开源",
+      "pdf_page": 2,
+      "folio": "iv"
+    },
+    {
+      "level": 2,
+      "title": "三、从一家企业的创造到各方的共同事业",
+      "pdf_page": 3,
+      "folio": "v"
+    }
+  ],
+  "links": 0,
+  "source_edition": "COSP-20261229-P01-v3",
+  "source_pdf_pages": [
+    4,
+    6
+  ],
+  "change_log": "changes.json",
+  "change_log_sha256": "57fda168b2f8f02e0e3c4ac21c28d836667cbcb0aa9270dc4e75344660103875",
+  "changed_paragraphs": 9,
+  "changed_folios": [
+    "iii",
+    "iv",
+    "v"
+  ],
+  "unchanged_folios": []
+}

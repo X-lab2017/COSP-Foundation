@@ -1,0 +1,169 @@
+{
+  "edition": "COSP-20261229-C02-v1",
+  "title": "开源通识读本",
+  "variant": "三篇九章本 · 第一篇 国家战略 · 第二章　开源支撑自主可控的产业技术体系",
+  "date": "2026-12-29",
+  "status": "第二章文字润色验收稿",
+  "file": "COSP-20261229-C02-v1.pdf",
+  "pages": 18,
+  "folios": [
+    19,
+    36
+  ],
+  "sha256": "7927e6edf6acc0a0493ab775b3a0df74e9b775726c9c94cd1faac78779fd1baa",
+  "bytes": 2108514,
+  "text": "chapter.md",
+  "text_sha256": "9b17bad8b4c625bda560973078e2caa47d609f4e77982b7e81a1ea513ef38f7b",
+  "data": "pages.json",
+  "data_sha256": "931b7a6713242d1b3088974846b387f0956fb14b9d3e430df1404290957a87bd",
+  "counts": {
+    "chapter": 1,
+    "lesson": 3,
+    "section": 9,
+    "concept": 11,
+    "theory": 7,
+    "feature": 4,
+    "conclusion": 1
+  },
+  "bookmarks": [
+    {
+      "level": 1,
+      "title": "第二章　开源支撑自主可控的产业技术体系",
+      "pdf_page": 1,
+      "folio": "19"
+    },
+    {
+      "level": 2,
+      "title": "第四讲　共享基础技术提高产业创新起点",
+      "pdf_page": 2,
+      "folio": "20"
+    },
+    {
+      "level": 3,
+      "title": "一、电力企业怎样成了基础软件的供给者",
+      "pdf_page": 2,
+      "folio": "20"
+    },
+    {
+      "level": 3,
+      "title": "二、下一代技术怎样改，要听得见各家的意见",
+      "pdf_page": 3,
+      "folio": "21"
+    },
+    {
+      "level": 3,
+      "title": "三、为有一技之长的企业打开创新之门",
+      "pdf_page": 5,
+      "folio": "23"
+    },
+    {
+      "level": 2,
+      "title": "第五讲　关键技术的持续供给关系产业安全",
+      "pdf_page": 6,
+      "folio": "24"
+    },
+    {
+      "level": 3,
+      "title": "一、供货渠道分散了，技术来源可能仍很集中",
+      "pdf_page": 6,
+      "folio": "24"
+    },
+    {
+      "level": 3,
+      "title": "二、设备还在用，软件却先停止了更新",
+      "pdf_page": 7,
+      "folio": "25"
+    },
+    {
+      "level": 3,
+      "title": "三、企业可以委托服务，还要保有独立判断的本领",
+      "pdf_page": 9,
+      "folio": "27"
+    },
+    {
+      "level": 3,
+      "title": "开源简史　从 Linux 到开源欧拉",
+      "pdf_page": 10,
+      "folio": "28"
+    },
+    {
+      "level": 2,
+      "title": "第六讲　公共投入应补足共用技术的供给缺口",
+      "pdf_page": 11,
+      "folio": "29"
+    },
+    {
+      "level": 3,
+      "title": "一、许多企业共同受益，费用怎样分担",
+      "pdf_page": 11,
+      "folio": "29"
+    },
+    {
+      "level": 3,
+      "title": "二、从一枚芯片看科研投入怎样惠及后来者",
+      "pdf_page": 12,
+      "folio": "30"
+    },
+    {
+      "level": 3,
+      "title": "三、把共同成果留给后来的人",
+      "pdf_page": 14,
+      "folio": "32"
+    },
+    {
+      "level": 3,
+      "title": "政策对读　把建设公共平台同培育项目、培养人才联系起来",
+      "pdf_page": 15,
+      "folio": "33"
+    },
+    {
+      "level": 2,
+      "title": "数说开源　我国哪些基础技术进入全球项目百强？",
+      "pdf_page": 16,
+      "folio": "34"
+    },
+    {
+      "level": 3,
+      "title": "从开源欧拉看一项技术能走多远",
+      "pdf_page": 17,
+      "folio": "35"
+    },
+    {
+      "level": 2,
+      "title": "本章结论　把共同积累的技术变成持续供给的能力",
+      "pdf_page": 18,
+      "folio": "36"
+    }
+  ],
+  "links": 49,
+  "source_edition": "COSP-20261229-P01-v3",
+  "source_pdf_pages": [
+    32,
+    49
+  ],
+  "change_log": "changes.json",
+  "change_log_sha256": "98534a1feba35593146f20f1f4c0387e43a7e7c9819ea9230bfb7879e277ba73",
+  "changed_paragraphs": 24,
+  "changed_folios": [
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "36"
+  ],
+  "unchanged_folios": [
+    "28",
+    "35"
+  ]
+}
