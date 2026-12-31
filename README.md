@@ -1,6 +1,24 @@
-# 开源通识读本　全球视野下的中国开源之路
+# 开源通识读本　开源的价值、战略与产业实践
 
-## 现行单行稿　·　2026 年 12 月 29 日验收
+## 全书准定稿 v1.1　·　2026 年 12 月 29 日验收
+
+**三篇九章二十七讲　·　169 页**　 [全书 PDF](editions/2026-12-29/full-v1.1/COSP-20261229-v1.1.pdf)　·　[逐页全文](editions/2026-12-29/full-v1.1/full.md)　·　[逐项修改对照表，40 页](editions/2026-12-29/full-v1.1/COSP-20261229-v1.1-changes.pdf)　·　[版本说明与验收原件](editions/2026-12-29/full-v1.1/README.md)
+
+[自序](editions/2026-12-29/full-v1.1/full.md#pi)　·　[前言](editions/2026-12-29/full-v1.1/full.md#piii)　·　[目录](editions/2026-12-29/full-v1.1/full.md#pvi)　·　[写给读者](editions/2026-12-29/full-v1.1/full.md#pviii)　·　[结语](editions/2026-12-29/full-v1.1/full.md#p152)　·　[参考文献](editions/2026-12-29/full-v1.1/full.md#p153)　·　[概念与学理索引](editions/2026-12-29/full-v1.1/full.md#p158)
+
+| 篇目 | 印刷页 | 逐章阅读 |
+| --- | --- | --- |
+| [第一篇　国家战略](editions/2026-12-29/full-v1.1/full.md#p1) | 1—54 | [第一章　自主创新](editions/2026-12-29/full-v1.1/full.md#p3) · [第二章　持续供给](editions/2026-12-29/full-v1.1/full.md#p20) · [第三章　国际竞争力](editions/2026-12-29/full-v1.1/full.md#p37) |
+| [第二篇　企业与产业](editions/2026-12-29/full-v1.1/full.md#p55) | 55—101 | [第四章　技术选择权](editions/2026-12-29/full-v1.1/full.md#p57) · [第五章　市场与回报](editions/2026-12-29/full-v1.1/full.md#p72) · [第六章　自主创新能力](editions/2026-12-29/full-v1.1/full.md#p87) |
+| [第三篇　中国实践与共同治理](editions/2026-12-29/full-v1.1/full.md#p102) | 102—151 | [第七章　跨企业互信](editions/2026-12-29/full-v1.1/full.md#p104) · [第八章　规模应用](editions/2026-12-29/full-v1.1/full.md#p120) · [第九章　生态持续发展](editions/2026-12-29/full-v1.1/full.md#p136) |
+
+本书面向党政领导干部、央国企及行业龙头企业决策者。国家为什么要大力发展开源？企业为什么要持续投入开源？为什么需要依托开放原子共建开源生态？三篇从使用者怎样成为创新发起者谈起，写到企业怎样作长远选择、各方怎样把共同事业办下去。
+
+后续编写和校对统一采用 v1.1 的卷首、三篇正文、结语和书末资料。第一章第 3—19 页沿用精修验收样章。[132 项修改记录](editions/2026-12-29/full-v1.1/changes.md)　·　[编写宪法](docs/constitution.md)　·　[编写基线](docs/writing-baseline.md)
+
+---
+
+## 历史单行稿　·　2026 年 12 月 29 日验收
 
 | 部分 | 原书页码 | 阅读与核对 |
 | --- | --- | --- |
@@ -8,7 +26,7 @@
 | [第一章　开源让更多人有能力自主创新](editions/2026-12-29/chapter-01-v3/chapter.md) | 2—18 | [PDF](editions/2026-12-29/chapter-01-v3/COSP-20261229-C01-v3.pdf)　·　[18 处修改](editions/2026-12-29/chapter-01-v3/changes.md) |
 | [第二章　开源支撑自主可控的产业技术体系](editions/2026-12-29/chapter-02-v1/chapter.md) | 19—36 | [PDF](editions/2026-12-29/chapter-02-v1/COSP-20261229-C02-v1.pdf)　·　[24 处修改](editions/2026-12-29/chapter-02-v1/changes.md) |
 
-后续合卷分别采用上列验收稿。历史合卷保存各自的页码与文字。序、前言和《写给读者》分别核对。
+下列旧稿保留各自的文字和页码，供回查编写过程。全书采用上列 v1.1。
 
 ## 卷首与第一篇　国家战略　·　统稿精修评审稿（卷首校订）　·　2026 年 12 月 29 日
 
@@ -22,7 +40,7 @@
 
 > 一项开源成果所能支持的创新，可以超出原有合作的范围。国家发展开源的一项战略意义，就在于让更多使用者有机会成为自主创新的发起者。
 
-**第一章文字以单行样章为准。** 本次修订保留原书第 2—18 页。与[上一版](editions/2026-12-28/chapter-01-v2/README.md)相比，12 页有 18 处文字调整。上列合卷保留当时原貌，后续合卷采用新样章。
+当时的第一章以单行样章为准。 本次修订保留原书第 2—18 页。与[上一版](editions/2026-12-28/chapter-01-v2/README.md)相比，12 页有 18 处文字调整。上列合卷保留当时原貌。
 
 [逐处对照](editions/2026-12-29/chapter-01-v3/changes.md)　·　[COSP 中文通识写作与润色](.agents/skills/cosp-chinese-writing/SKILL.md)　·　[编写宪法](docs/constitution.md)　·　[编写基线](docs/writing-baseline.md)
 
@@ -32,16 +50,16 @@
 
 用战略主张统领知识体系，让知识成为读者形成判断的依据。本书面向党政领导干部、央国企及行业龙头企业决策者，讨论怎样以开放合作赢得创新主动权。
 
-| 篇章 | 读者面临的选择 | 当前入口 |
+| 篇章 | 读者面临的选择 | 当时入口 |
 | --- | --- | --- |
 | [卷首](editions/2026-12-28/front-part-01/full.md#pi) | 为什么从开源看自主创新、产业发展与共同治理？ | [前言](editions/2026-12-28/front-part-01/full.md#piii) · [全书目录](editions/2026-12-28/front-part-01/full.md#pvi) · [写给读者](editions/2026-12-28/front-part-01/full.md#pviii) |
-| 第一篇　国家战略 | 国家为什么要大力发展开源？ | [第一章现行样章](editions/2026-12-29/chapter-01-v3/chapter.md#p2) · [第二章](editions/2026-12-28/front-part-01/full.md#p12) · [第三章](editions/2026-12-28/front-part-01/full.md#p20) |
+| 第一篇　国家战略 | 国家为什么要大力发展开源？ | [第一章当时样章](editions/2026-12-29/chapter-01-v3/chapter.md#p2) · [第二章](editions/2026-12-28/front-part-01/full.md#p12) · [第三章](editions/2026-12-28/front-part-01/full.md#p20) |
 | 第二篇　企业与产业 | 企业为什么要持续投入开源？ | [第四至六章编写分工](workbench/next-six.md#c4) |
 | 第三篇　中国实践与共同治理 | 为什么需要依托开放原子共建开源生态？ | [第七至九章编写分工](workbench/next-six.md#c7) |
 
 该验收稿包括卷首与第一篇三章九讲。其目录中第二、三篇为当时的拟定篇目。
 
-## 第四至九章从这里开始
+## 第四至九章早期编写说明
 
 1. 读[编写宪法](docs/constitution.md)与[编写基线](docs/writing-baseline.md)，对照[六章十八讲](workbench/next-six.md)，明确这一章帮助读者作什么决定。
 2. 查[第一篇概念与学理索引](workbench/first-part-index.md)，复制[章稿工作单](docs/templates/chapter.md)。案例限专家材料与同一案例的必要延伸。
@@ -75,7 +93,7 @@
 
 ## 两个版本分别维护
 
-本仓库维护三篇九章本的历次试写稿和分篇验收稿。另一本[五篇十六章 · 308 页合订本](https://will-ww.github.io/COSP-Book/reading/)沿用 [COSP-Book 的目录与书签](https://github.com/will-ww/COSP-Book/blob/main/book/current/workbook.md)，版本号为 `COSP-20261225-308`。两册各有独立的章节和页码，引用时请注明版本。
+本仓库维护三篇九章本的全书准定稿、历次试写稿和分篇验收稿。另一本[五篇十六章 · 308 页合订本](https://will-ww.github.io/COSP-Book/reading/)沿用 [COSP-Book 的目录与书签](https://github.com/will-ww/COSP-Book/blob/main/book/current/workbook.md)，版本号为 `COSP-20261225-308`。两册各有独立的章节和页码，引用时请注明版本。
 
 ## 历次编写材料
 

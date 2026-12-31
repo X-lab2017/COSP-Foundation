@@ -1,8 +1,8 @@
 # 《开源通识读本》基金会版协作说明
 
-先读[编写宪法](docs/constitution.md)、[基金会需求](docs/foundation-brief.md)和[本轮编写基线](docs/writing-baseline.md)。第一章以[2026 年 12 月 29 日润色验收样章，第 2—18 页](editions/2026-12-29/chapter-01-v3/README.md)为准。[前言，第 iii—v 页](editions/2026-12-29/preface-v1/README.md)与[第二章，第 19—36 页](editions/2026-12-29/chapter-02-v1/README.md)分别采用已验收的单行稿。卷首其余部分及后续各章分别核对最新指定底稿，勿从旧合卷覆盖新稿。编写、润色与对照时参看 [COSP 中文通识写作与润色](.agents/skills/cosp-chinese-writing/SKILL.md)。先对照[前言](editions/2026-12-29/preface-v1/preface.md#piii)和[目录](editions/2026-12-29/front-part-01-v3/full.md#pvi)，再查[六章十八讲分工](workbench/next-six.md)与[已讲概念和学理](workbench/first-part-index.md)。
+先读[编写宪法](docs/constitution.md)、[基金会需求](docs/foundation-brief.md)和[编写基线](docs/writing-baseline.md)。**现行底本为 2026 年 12 月 29 日验收的[全书准定稿 v1.1](editions/2026-12-29/full-v1.1/README.md)**，共 169 页，含封面、卷首 i—viii 页、正文及书末第 1—160 页。后续修订取用本版[验收原件](editions/2026-12-29/full-v1.1/original/)，对照[逐页全文](editions/2026-12-29/full-v1.1/full.md)、[变更记录](editions/2026-12-29/full-v1.1/changes.md)和[版本清单](editions/2026-12-29/full-v1.1/edition.json)。本版完整取代此前分别指定的单行稿和历史合卷。
 
-第四至九章沿用三篇九章二十七讲的编排。后两篇目录为拟定篇目。早期[主张](book/claims.md)、[三级目录](book/outline.md)及[工作本](workbench/README.md)保留论证和审读记录。旧节号、固定目数、双面定额和页数不沿用。
+依次核对[自序](editions/2026-12-29/full-v1.1/full.md#pi)、[前言](editions/2026-12-29/full-v1.1/full.md#piii)、[目录](editions/2026-12-29/full-v1.1/full.md#pvi)和[写给读者](editions/2026-12-29/full-v1.1/full.md#pviii)。[第一章第 3—19 页](editions/2026-12-29/full-v1.1/full.md#p3)为精修样章。三篇九章二十七讲均已收入全书，参见[概念与学理索引](editions/2026-12-29/full-v1.1/full.md#p158)。早期[主张](book/claims.md)、[三级目录](book/outline.md)及[工作本](workbench/README.md)保留论证和审读记录。历史版本页码和分册导读不自动并回现稿。编写、润色与对照时参看 [COSP 中文通识写作与润色](.agents/skills/cosp-chinese-writing/SKILL.md)。
 
 - 用战略主张统领知识体系，让知识成为读者形成判断的依据。先按[章稿工作单](docs/templates/chapter.md)确定本篇、本章和三讲的关系，再组织材料。面向没有技术背景的决策者，保留有力的原句和必要的事实关系。
 - 优先吸收专家主张。只用专家给定的案例或沿原案例核实的延伸。没有材料先留待核项。讲话、政策、事实与编者推论分开，书目统一收入书末附录。

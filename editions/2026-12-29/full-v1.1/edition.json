@@ -1,0 +1,1322 @@
+{
+  "edition": "COSP-20261229-v1.1",
+  "title": "开源通识读本",
+  "subtitle": "开源的价值、战略与产业实践",
+  "status": "全书准定稿 v1.1 验收基线",
+  "date": "2026-12-29",
+  "original": {
+    "filename": "开源通识读本_全书准定稿_v1.1.pdf",
+    "bytes": 35999988,
+    "sha256": "4b87d17edfa8aa282c433d54b9c91e73a4531f544b2a2950286f3f7ae6c12b4d",
+    "parts": [
+      "original/COSP-20261229-v1.1.pdf.001",
+      "original/COSP-20261229-v1.1.pdf.002",
+      "original/COSP-20261229-v1.1.pdf.003"
+    ]
+  },
+  "file": "COSP-20261229-v1.1.pdf",
+  "sha256": "9049786d33e7c08c1d76aecfb8504f5dac31f255cb0ab63425f49bbeab32926e",
+  "file_purpose": "单文件阅读版，合并内嵌字体并清理未用字形。验收原件按 original.parts 所列顺序连接。",
+  "pages": 169,
+  "front": [
+    "i",
+    "viii"
+  ],
+  "folios": [
+    1,
+    160
+  ],
+  "counts": {
+    "part": 3,
+    "chapter": 9,
+    "lesson": 27,
+    "changes": 132,
+    "pages_changed": 115,
+    "pages_unchanged": 54
+  },
+  "chapter_ranges": [
+    [
+      3,
+      19
+    ],
+    [
+      20,
+      36
+    ],
+    [
+      37,
+      54
+    ],
+    [
+      57,
+      71
+    ],
+    [
+      72,
+      86
+    ],
+    [
+      87,
+      101
+    ],
+    [
+      104,
+      119
+    ],
+    [
+      120,
+      135
+    ],
+    [
+      136,
+      151
+    ]
+  ],
+  "text": "full.md",
+  "data": "pages.json",
+  "bookmarks": [
+    {
+      "level": 1,
+      "title": "封面",
+      "pdf_page": 1,
+      "folio": "0"
+    },
+    {
+      "level": 1,
+      "title": "自序　以开放合作赢得创新主动权",
+      "pdf_page": 2,
+      "folio": "i"
+    },
+    {
+      "level": 1,
+      "title": "前言　让开源成为中国创新的持久力量",
+      "pdf_page": 4,
+      "folio": "iii"
+    },
+    {
+      "level": 1,
+      "title": "目录",
+      "pdf_page": 7,
+      "folio": "vi"
+    },
+    {
+      "level": 2,
+      "title": "目录（续）",
+      "pdf_page": 8,
+      "folio": "vii"
+    },
+    {
+      "level": 1,
+      "title": "写给读者　开源的价值：战略、产业与中国实践",
+      "pdf_page": 9,
+      "folio": "viii"
+    },
+    {
+      "level": 1,
+      "title": "第一篇　国家战略",
+      "pdf_page": 10,
+      "folio": "1"
+    },
+    {
+      "level": 2,
+      "title": "开源与国家创新体系　人工智能时代，开源关乎国家的创新主动权",
+      "pdf_page": 11,
+      "folio": "2"
+    },
+    {
+      "level": 2,
+      "title": "第一章　开源让更多人有能力自主创新",
+      "pdf_page": 12,
+      "folio": "3"
+    },
+    {
+      "level": 3,
+      "title": "第一讲　开源扩大了自主创新的空间",
+      "pdf_page": 13,
+      "folio": "4"
+    },
+    {
+      "level": 4,
+      "title": "一、芯片的研制者怎样成了操作系统的改进者",
+      "pdf_page": 13,
+      "folio": "4"
+    },
+    {
+      "level": 4,
+      "title": "二、一个行业急需的改进，能不能先用起来",
+      "pdf_page": 14,
+      "folio": "5"
+    },
+    {
+      "level": 4,
+      "title": "三、让一家企业的改进成为同行的积累",
+      "pdf_page": 15,
+      "folio": "6"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　开源五十年　从分享程序到共同维护",
+      "pdf_page": 16,
+      "folio": "7"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　让后来的人有权改，也有办法一起改",
+      "pdf_page": 17,
+      "folio": "8"
+    },
+    {
+      "level": 3,
+      "title": "第二讲　开源协作让产业需求牵引科研攻关",
+      "pdf_page": 18,
+      "folio": "9"
+    },
+    {
+      "level": 4,
+      "title": "一、生产中的发现怎样成为共同的研究课题",
+      "pdf_page": 18,
+      "folio": "9"
+    },
+    {
+      "level": 4,
+      "title": "二、企业参与联合攻关，从共同选题开始",
+      "pdf_page": 20,
+      "folio": "11"
+    },
+    {
+      "level": 4,
+      "title": "三、让生产中的发现改变研究方向",
+      "pdf_page": 21,
+      "folio": "12"
+    },
+    {
+      "level": 4,
+      "title": "政策对读　把开放研究成果同开放应用场景联系起来",
+      "pdf_page": 22,
+      "folio": "13"
+    },
+    {
+      "level": 3,
+      "title": "第三讲　开源让一次突破带动更多探索",
+      "pdf_page": 23,
+      "folio": "14"
+    },
+    {
+      "level": 4,
+      "title": "一、从开源鸿蒙出发，走进矿井和隧道",
+      "pdf_page": 23,
+      "folio": "14"
+    },
+    {
+      "level": 4,
+      "title": "二、AI 卫星与太空算力，天地之间怎样分工",
+      "pdf_page": 24,
+      "folio": "15"
+    },
+    {
+      "level": 4,
+      "title": "三、从“一生一芯”看一次合作留下了什么",
+      "pdf_page": 25,
+      "folio": "16"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　开源鸿蒙位居全球开源项目影响力榜首",
+      "pdf_page": 26,
+      "folio": "17"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　从一套系统出发，各行各业有了自己的课题",
+      "pdf_page": 27,
+      "folio": "18"
+    },
+    {
+      "level": 3,
+      "title": "本章结论　把产业优势转化为自主创新优势",
+      "pdf_page": 28,
+      "folio": "19"
+    },
+    {
+      "level": 2,
+      "title": "第二章　开源支撑自主可控的产业技术体系",
+      "pdf_page": 29,
+      "folio": "20"
+    },
+    {
+      "level": 3,
+      "title": "第四讲　共享基础技术提高产业创新起点",
+      "pdf_page": 30,
+      "folio": "21"
+    },
+    {
+      "level": 4,
+      "title": "一、电力企业怎样成了基础软件的供给者",
+      "pdf_page": 30,
+      "folio": "21"
+    },
+    {
+      "level": 4,
+      "title": "二、下一代技术怎样改，要听得见各家的意见",
+      "pdf_page": 31,
+      "folio": "22"
+    },
+    {
+      "level": 4,
+      "title": "三、为有一技之长的企业打开创新之门",
+      "pdf_page": 33,
+      "folio": "24"
+    },
+    {
+      "level": 3,
+      "title": "第五讲　关键技术的持续供给关系产业安全",
+      "pdf_page": 34,
+      "folio": "25"
+    },
+    {
+      "level": 4,
+      "title": "一、供货渠道分散了，技术来源可能仍很集中",
+      "pdf_page": 34,
+      "folio": "25"
+    },
+    {
+      "level": 4,
+      "title": "二、设备还在用，软件却先停止了更新",
+      "pdf_page": 35,
+      "folio": "26"
+    },
+    {
+      "level": 4,
+      "title": "三、企业可以委托服务，还要保有独立判断的本领",
+      "pdf_page": 37,
+      "folio": "28"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　Linux 三十五年，谁在接续这份工作",
+      "pdf_page": 38,
+      "folio": "29"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　开源欧拉怎样成为产业的长期选择",
+      "pdf_page": 39,
+      "folio": "30"
+    },
+    {
+      "level": 3,
+      "title": "第六讲　公共投入应补足共用技术的供给缺口",
+      "pdf_page": 40,
+      "folio": "31"
+    },
+    {
+      "level": 4,
+      "title": "一、许多企业共同受益，费用怎样分担",
+      "pdf_page": 40,
+      "folio": "31"
+    },
+    {
+      "level": 4,
+      "title": "二、从一枚芯片看科研投入怎样惠及后来者",
+      "pdf_page": 41,
+      "folio": "32"
+    },
+    {
+      "level": 4,
+      "title": "三、把共同成果留给后来的人",
+      "pdf_page": 43,
+      "folio": "34"
+    },
+    {
+      "level": 4,
+      "title": "政策对读　把建设公共平台同培育项目、培养人才联系起来",
+      "pdf_page": 44,
+      "folio": "35"
+    },
+    {
+      "level": 3,
+      "title": "本章结论　把共同积累的技术变成持续供给的能力",
+      "pdf_page": 45,
+      "folio": "36"
+    },
+    {
+      "level": 2,
+      "title": "第三章　参与全球开源增强中国的国际竞争力",
+      "pdf_page": 46,
+      "folio": "37"
+    },
+    {
+      "level": 3,
+      "title": "第七讲　中国的产业需求可以成为全球创新议题",
+      "pdf_page": 47,
+      "folio": "38"
+    },
+    {
+      "level": 4,
+      "title": "一、超大规模市场使共性难题更早显现",
+      "pdf_page": 47,
+      "folio": "38"
+    },
+    {
+      "level": 4,
+      "title": "二、让更多人用得起人工智能，成为各国共同的课题",
+      "pdf_page": 48,
+      "folio": "39"
+    },
+    {
+      "level": 4,
+      "title": "三、共同的检验办法让中国经验走得更远",
+      "pdf_page": 50,
+      "folio": "41"
+    },
+    {
+      "level": 4,
+      "title": "政策对读　把开放技术成果同支持各国自主创新联系起来",
+      "pdf_page": 50,
+      "folio": "41"
+    },
+    {
+      "level": 3,
+      "title": "第八讲　用户和配套企业共同影响技术走向",
+      "pdf_page": 51,
+      "folio": "42"
+    },
+    {
+      "level": 4,
+      "title": "一、先行者的试用，能让同行看清长远的需要",
+      "pdf_page": 51,
+      "folio": "42"
+    },
+    {
+      "level": 4,
+      "title": "二、配套企业的投资怎样增加用户的选择",
+      "pdf_page": 53,
+      "folio": "44"
+    },
+    {
+      "level": 4,
+      "title": "三、配套办法向同行开放，新来的企业也有机会参加竞争",
+      "pdf_page": 54,
+      "folio": "45"
+    },
+    {
+      "level": 3,
+      "title": "第九讲　持续贡献提升中国的国际话语权",
+      "pdf_page": 55,
+      "folio": "46"
+    },
+    {
+      "level": 4,
+      "title": "一、参加别人发起的事业，也能掌握创新主动权",
+      "pdf_page": 55,
+      "folio": "46"
+    },
+    {
+      "level": 4,
+      "title": "二、中国发起的项目，怎样让后来者也能主持工作",
+      "pdf_page": 56,
+      "folio": "47"
+    },
+    {
+      "level": 4,
+      "title": "三、从共同实践到共同规则",
+      "pdf_page": 57,
+      "folio": "48"
+    },
+    {
+      "level": 4,
+      "title": "中国开源简史　中国开源走过的路",
+      "pdf_page": 59,
+      "folio": "50"
+    },
+    {
+      "level": 4,
+      "title": "中国开源简史　从参与国际项目到组织全球协作",
+      "pdf_page": 60,
+      "folio": "51"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　从三张地图看中国开源的世界位置",
+      "pdf_page": 61,
+      "folio": "52"
+    },
+    {
+      "level": 4,
+      "title": "数说开源（续）　一份改进，怎样把两个国家的同行联系起来",
+      "pdf_page": 62,
+      "folio": "53"
+    },
+    {
+      "level": 3,
+      "title": "本章结论　使中国的创造成为世界继续创新的起点",
+      "pdf_page": 63,
+      "folio": "54"
+    },
+    {
+      "level": 1,
+      "title": "第二篇　企业与产业",
+      "pdf_page": 64,
+      "folio": "55"
+    },
+    {
+      "level": 2,
+      "title": "企业开源经济学　开源为企业省去了多少重复投入",
+      "pdf_page": 65,
+      "folio": "56"
+    },
+    {
+      "level": 2,
+      "title": "第四章　持续投入让企业掌握技术选择权",
+      "pdf_page": 66,
+      "folio": "57"
+    },
+    {
+      "level": 3,
+      "title": "第十讲　开源投入的回报要看产品全周期",
+      "pdf_page": 67,
+      "folio": "58"
+    },
+    {
+      "level": 4,
+      "title": "一、早一步进入市场，企业还赢得了什么",
+      "pdf_page": 67,
+      "folio": "58"
+    },
+    {
+      "level": 4,
+      "title": "二、换一条技术路线，原有的积累能带走多少",
+      "pdf_page": 68,
+      "folio": "59"
+    },
+    {
+      "level": 4,
+      "title": "三、企业对不同的技术，可以有不同的投入",
+      "pdf_page": 70,
+      "folio": "61"
+    },
+    {
+      "level": 4,
+      "title": "政策对读　让企业有条件为长远发展安排研发投入",
+      "pdf_page": 70,
+      "folio": "61"
+    },
+    {
+      "level": 3,
+      "title": "第十一讲　共同维护怎样减少产品换代时的重复投入",
+      "pdf_page": 71,
+      "folio": "62"
+    },
+    {
+      "level": 4,
+      "title": "一、已经改好的地方，为什么换代时还要再改",
+      "pdf_page": 71,
+      "folio": "62"
+    },
+    {
+      "level": 4,
+      "title": "二、把今天的改进留给下一代产品",
+      "pdf_page": 72,
+      "folio": "63"
+    },
+    {
+      "level": 4,
+      "title": "三、共同开发的费用由谁来出",
+      "pdf_page": 73,
+      "folio": "64"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　红帽怎样把共同研发同长期服务结合起来",
+      "pdf_page": 74,
+      "folio": "65"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　一项改进，今后还要重做多少次",
+      "pdf_page": 75,
+      "folio": "66"
+    },
+    {
+      "level": 3,
+      "title": "第十二讲　自主研发让企业保有技术选择权",
+      "pdf_page": 76,
+      "folio": "67"
+    },
+    {
+      "level": 4,
+      "title": "一、同行都准备换代，本企业要不要跟上",
+      "pdf_page": 76,
+      "folio": "67"
+    },
+    {
+      "level": 4,
+      "title": "二、原来的伙伴另有打算，谁能接着做",
+      "pdf_page": 77,
+      "folio": "68"
+    },
+    {
+      "level": 4,
+      "title": "三、新旧两种办法都行得通的那段时间",
+      "pdf_page": 79,
+      "folio": "70"
+    },
+    {
+      "level": 3,
+      "title": "本章结论　把对客户的长期承诺算进今天的研发投入",
+      "pdf_page": 80,
+      "folio": "71"
+    },
+    {
+      "level": 2,
+      "title": "第五章　开源扩大市场，企业凭专长赢得回报",
+      "pdf_page": 81,
+      "folio": "72"
+    },
+    {
+      "level": 3,
+      "title": "第十三讲　同行可以共建技术基础，各自在产品上竞争",
+      "pdf_page": 82,
+      "folio": "73"
+    },
+    {
+      "level": 4,
+      "title": "一、最早拿出成果的企业，为什么愿意请同行参加",
+      "pdf_page": 82,
+      "folio": "73"
+    },
+    {
+      "level": 4,
+      "title": "二、从同一份成果出发，做成各有长处的产品",
+      "pdf_page": 83,
+      "folio": "74"
+    },
+    {
+      "level": 4,
+      "title": "三、市场扩大了，一门专长也能支撑一家企业",
+      "pdf_page": 84,
+      "folio": "75"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　云计算企业怎样共建一套调度软件",
+      "pdf_page": 85,
+      "folio": "76"
+    },
+    {
+      "level": 3,
+      "title": "第十四讲　兼容互通为产业伙伴拓展市场",
+      "pdf_page": 86,
+      "folio": "77"
+    },
+    {
+      "level": 4,
+      "title": "一、散在各家的需求，怎样合成一个市场",
+      "pdf_page": 86,
+      "folio": "77"
+    },
+    {
+      "level": 4,
+      "title": "二、一项兼容的承诺，要说清哪些东西能接着用",
+      "pdf_page": 87,
+      "folio": "78"
+    },
+    {
+      "level": 4,
+      "title": "三、将来有可能换，今天才愿意买",
+      "pdf_page": 88,
+      "folio": "79"
+    },
+    {
+      "level": 4,
+      "title": "政策对读　从第一家愿意试用到更多企业敢于采用",
+      "pdf_page": 89,
+      "folio": "80"
+    },
+    {
+      "level": 3,
+      "title": "第十五讲　可靠的产品和服务为企业赢得持续回报",
+      "pdf_page": 90,
+      "folio": "81"
+    },
+    {
+      "level": 4,
+      "title": "一、客户已经拿到了软件，为什么还愿意付费",
+      "pdf_page": 90,
+      "folio": "81"
+    },
+    {
+      "level": 4,
+      "title": "二、一份订单的收入，要负担多长时间的工作",
+      "pdf_page": 91,
+      "folio": "82"
+    },
+    {
+      "level": 4,
+      "title": "三、使用技术的企业，也有自己的回报",
+      "pdf_page": 92,
+      "folio": "83"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　商业开源软件的收入从哪里来",
+      "pdf_page": 93,
+      "folio": "84"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　从初次试用到签下第一份合同",
+      "pdf_page": 94,
+      "folio": "85"
+    },
+    {
+      "level": 3,
+      "title": "本章结论　让伙伴有生意可做，让客户有选择的余地",
+      "pdf_page": 95,
+      "folio": "86"
+    },
+    {
+      "level": 2,
+      "title": "第六章　参与开源让企业积累自主创新能力",
+      "pdf_page": 96,
+      "folio": "87"
+    },
+    {
+      "level": 3,
+      "title": "第十六讲　吸收外部知识需要自身的研发积累",
+      "pdf_page": 97,
+      "folio": "88"
+    },
+    {
+      "level": 4,
+      "title": "一、自己走过的弯路，也能帮助读懂别人的成果",
+      "pdf_page": 97,
+      "folio": "88"
+    },
+    {
+      "level": 4,
+      "title": "二、哪些技术值得企业长期保留研发队伍",
+      "pdf_page": 98,
+      "folio": "89"
+    },
+    {
+      "level": 4,
+      "title": "三、在共同研究中学会作判断",
+      "pdf_page": 99,
+      "folio": "90"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　昇腾从研制芯片到同伙伴共建软件",
+      "pdf_page": 100,
+      "folio": "91"
+    },
+    {
+      "level": 3,
+      "title": "第十七讲　企业靠持续贡献赢得技术影响力",
+      "pdf_page": 101,
+      "folio": "92"
+    },
+    {
+      "level": 4,
+      "title": "一、一家企业的需要，怎样成为大家的课题",
+      "pdf_page": 101,
+      "folio": "92"
+    },
+    {
+      "level": 4,
+      "title": "二、自己的产品暂时用不上，还要不要派人做",
+      "pdf_page": 102,
+      "folio": "93"
+    },
+    {
+      "level": 4,
+      "title": "三、从共同决定的变化中辨认企业的贡献",
+      "pdf_page": 103,
+      "folio": "94"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　PyTorch 怎样从研究工具走向产业共建",
+      "pdf_page": 104,
+      "folio": "95"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　经验怎样改变企业参与开源的回报",
+      "pdf_page": 105,
+      "folio": "96"
+    },
+    {
+      "level": 3,
+      "title": "第十八讲　企业要把个人经验转化为组织能力",
+      "pdf_page": 106,
+      "folio": "97"
+    },
+    {
+      "level": 4,
+      "title": "一、交给后来人的，还有当初舍弃的办法",
+      "pdf_page": 106,
+      "folio": "97"
+    },
+    {
+      "level": 4,
+      "title": "二、一个部门积累的经验，怎样成为全企业的本领",
+      "pdf_page": 107,
+      "folio": "98"
+    },
+    {
+      "level": 4,
+      "title": "三、带出一个能独立主持研究的人，算谁的业绩",
+      "pdf_page": 108,
+      "folio": "99"
+    },
+    {
+      "level": 4,
+      "title": "政策对读　把培养人才同评价贡献联系起来",
+      "pdf_page": 109,
+      "folio": "100"
+    },
+    {
+      "level": 3,
+      "title": "本章结论　为下一次创新留下能作判断、能组织合作的人",
+      "pdf_page": 110,
+      "folio": "101"
+    },
+    {
+      "level": 1,
+      "title": "第三篇　中国实践与共同治理",
+      "pdf_page": 111,
+      "folio": "102"
+    },
+    {
+      "level": 2,
+      "title": "数说开源　开放原子的 77 个项目覆盖哪些技术？",
+      "pdf_page": 112,
+      "folio": "103"
+    },
+    {
+      "level": 2,
+      "title": "第七章　开放原子以共同规则增进跨企业互信",
+      "pdf_page": 113,
+      "folio": "104"
+    },
+    {
+      "level": 3,
+      "title": "第十九讲　长期共用的资产可以交由中立机构托管",
+      "pdf_page": 114,
+      "folio": "105"
+    },
+    {
+      "level": 4,
+      "title": "一、共同事业做大以后，同行要有参与决定的把握",
+      "pdf_page": 114,
+      "folio": "105"
+    },
+    {
+      "level": 4,
+      "title": "二、同一套软件，为什么开源以后还要捐赠",
+      "pdf_page": 115,
+      "folio": "106"
+    },
+    {
+      "level": 4,
+      "title": "三、受托管理共同资产，给各家施展专长留下余地",
+      "pdf_page": 116,
+      "folio": "107"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　Linux 基金会，从支持操作系统到共建人工智能工具",
+      "pdf_page": 117,
+      "folio": "108"
+    },
+    {
+      "level": 3,
+      "title": "第二十讲　共同规则也要约束发起者",
+      "pdf_page": 118,
+      "folio": "109"
+    },
+    {
+      "level": 4,
+      "title": "一、使用者能提出议题，研制者有责任说明取舍",
+      "pdf_page": 118,
+      "folio": "109"
+    },
+    {
+      "level": 4,
+      "title": "二、阿帕奇把技术决定交给长期承担责任的人",
+      "pdf_page": 119,
+      "folio": "110"
+    },
+    {
+      "level": 4,
+      "title": "三、改变一项约定，也要有约定",
+      "pdf_page": 120,
+      "folio": "111"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　从八个人的通信到许多项目的议事规则",
+      "pdf_page": 121,
+      "folio": "112"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　开放原子从孵化基础软件走向支持行业共建",
+      "pdf_page": 122,
+      "folio": "113"
+    },
+    {
+      "level": 3,
+      "title": "第二十一讲　利益共享、风险共担是长期合作的基础",
+      "pdf_page": 123,
+      "folio": "114"
+    },
+    {
+      "level": 4,
+      "title": "一、让承担共同工作的人也能发展自己的专长",
+      "pdf_page": 123,
+      "folio": "114"
+    },
+    {
+      "level": 4,
+      "title": "二、沿着软件的来路，找到值得共同照管的地方",
+      "pdf_page": 124,
+      "folio": "115"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　两个仓库占了约一半的软件包、近八成的依赖记录",
+      "pdf_page": 125,
+      "folio": "116"
+    },
+    {
+      "level": 4,
+      "title": "三、商量怎样分担风险，要先说清各自许诺了什么",
+      "pdf_page": 126,
+      "folio": "117"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　开源鸿蒙的七层生态怎样支持一款应用？",
+      "pdf_page": 127,
+      "folio": "118"
+    },
+    {
+      "level": 3,
+      "title": "本章结论　让后来者也有把握为共同事业作长远打算",
+      "pdf_page": 128,
+      "folio": "119"
+    },
+    {
+      "level": 2,
+      "title": "第八章　开放原子推动开源成果走向规模应用",
+      "pdf_page": 129,
+      "folio": "120"
+    },
+    {
+      "level": 3,
+      "title": "第二十二讲　开放原子能把企业需求转化为产业共同课题",
+      "pdf_page": 130,
+      "folio": "121"
+    },
+    {
+      "level": 4,
+      "title": "一、从多次交付中找出反复要做的工作",
+      "pdf_page": 130,
+      "folio": "121"
+    },
+    {
+      "level": 4,
+      "title": "二、龙头企业能给同行一次难得的检验机会",
+      "pdf_page": 131,
+      "folio": "122"
+    },
+    {
+      "level": 4,
+      "title": "三、行业的难题常落在几个项目的分工之间",
+      "pdf_page": 132,
+      "folio": "123"
+    },
+    {
+      "level": 4,
+      "title": "中国实践　电鸿开源社区怎样组织行业合作",
+      "pdf_page": 133,
+      "folio": "124"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　从电鸿的四份记录看一项技术怎样推广",
+      "pdf_page": 134,
+      "folio": "125"
+    },
+    {
+      "level": 3,
+      "title": "第二十三讲　从试点走向规模应用需要行业协作",
+      "pdf_page": 135,
+      "folio": "126"
+    },
+    {
+      "level": 4,
+      "title": "一、把第一家企业提供的条件也写下来",
+      "pdf_page": 135,
+      "folio": "126"
+    },
+    {
+      "level": 4,
+      "title": "二、把可以共用的检验提前到整机出厂以前",
+      "pdf_page": 136,
+      "folio": "127"
+    },
+    {
+      "level": 4,
+      "title": "三、行业测评可以共用，现场验收还要看本企业的业务",
+      "pdf_page": 137,
+      "folio": "128"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　一所大学的研究怎样成了各地共用的标准",
+      "pdf_page": 138,
+      "folio": "129"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　一套开放标准，为什么需要这么多配套工作？",
+      "pdf_page": 139,
+      "folio": "130"
+    },
+    {
+      "level": 3,
+      "title": "第二十四讲　跨区域协作让一地的创新惠及更多企业",
+      "pdf_page": 140,
+      "folio": "131"
+    },
+    {
+      "level": 4,
+      "title": "一、把几家企业零星的需要合起来，专门人才就有了用武之地",
+      "pdf_page": 140,
+      "folio": "131"
+    },
+    {
+      "level": 4,
+      "title": "二、借用外地的办法，先看同行当初怎样作选择",
+      "pdf_page": 141,
+      "folio": "132"
+    },
+    {
+      "level": 4,
+      "title": "三、让后来采用的地方也能给同行留下经验",
+      "pdf_page": 142,
+      "folio": "133"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　十座城市的开源人才分布与变化",
+      "pdf_page": 143,
+      "folio": "134"
+    },
+    {
+      "level": 3,
+      "title": "本章结论　让一家企业的试验成为同行的判断依据",
+      "pdf_page": 144,
+      "folio": "135"
+    },
+    {
+      "level": 2,
+      "title": "第九章　开放原子以专业运营支持开源生态持续发展",
+      "pdf_page": 145,
+      "folio": "136"
+    },
+    {
+      "level": 3,
+      "title": "第二十五讲　公益支持与市场投入相互补充",
+      "pdf_page": 146,
+      "folio": "137"
+    },
+    {
+      "level": 4,
+      "title": "一、受益的单位越多，越需要有人把分散的力量组织起来",
+      "pdf_page": 146,
+      "folio": "137"
+    },
+    {
+      "level": 4,
+      "title": "二、一笔捐赠的用处，要看它给后来的人留下了什么",
+      "pdf_page": 147,
+      "folio": "138"
+    },
+    {
+      "level": 4,
+      "title": "三、基金会孵化项目，企业把成果做成产品",
+      "pdf_page": 148,
+      "folio": "139"
+    },
+    {
+      "level": 4,
+      "title": "中国实践　开放原子“校源行”把社区里的工作带进课堂",
+      "pdf_page": 149,
+      "folio": "140"
+    },
+    {
+      "level": 3,
+      "title": "第二十六讲　让长期成效引导下一轮投入",
+      "pdf_page": 150,
+      "folio": "141"
+    },
+    {
+      "level": 4,
+      "title": "一、同样是接着用，用户作的打算可能很不相同",
+      "pdf_page": 150,
+      "folio": "141"
+    },
+    {
+      "level": 4,
+      "title": "二、沿着一件事的办理经过，辨认谁在承担责任",
+      "pdf_page": 151,
+      "folio": "142"
+    },
+    {
+      "level": 4,
+      "title": "三、调整一笔资助，须考虑仍在使用成果的人",
+      "pdf_page": 152,
+      "folio": "143"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　用 OpenDigger 读懂开源协作",
+      "pdf_page": 153,
+      "folio": "144"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　活跃度、贡献度和影响力，各能说明什么？",
+      "pdf_page": 154,
+      "folio": "145"
+    },
+    {
+      "level": 3,
+      "title": "第二十七讲　人才接续决定开源生态的长久活力",
+      "pdf_page": 155,
+      "folio": "146"
+    },
+    {
+      "level": 4,
+      "title": "一、在校时参加的研究，课程结束后还可以接着做",
+      "pdf_page": 155,
+      "folio": "146"
+    },
+    {
+      "level": 4,
+      "title": "二、认清一份贡献，要知道它改变了谁的判断",
+      "pdf_page": 156,
+      "folio": "147"
+    },
+    {
+      "level": 4,
+      "title": "三、能独立选题的人，也需要组织伙伴的机会",
+      "pdf_page": 157,
+      "folio": "148"
+    },
+    {
+      "level": 4,
+      "title": "开源简史　一项暑期计划怎样吸引各地同行带新人",
+      "pdf_page": 158,
+      "folio": "149"
+    },
+    {
+      "level": 4,
+      "title": "数说开源　开源之夏，学生的贡献怎样留在项目里？",
+      "pdf_page": 159,
+      "folio": "150"
+    },
+    {
+      "level": 3,
+      "title": "本章结论　让今天的参加者有能力发起明天的合作",
+      "pdf_page": 160,
+      "folio": "151"
+    },
+    {
+      "level": 1,
+      "title": "结语　前人留下的知识，后来者开辟的道路",
+      "pdf_page": 161,
+      "folio": "152"
+    },
+    {
+      "level": 1,
+      "title": "附录　参考文献",
+      "pdf_page": 162,
+      "folio": "153"
+    },
+    {
+      "level": 2,
+      "title": "国家战略与政策文件",
+      "pdf_page": 162,
+      "folio": "153"
+    },
+    {
+      "level": 2,
+      "title": "创新理论与发展报告",
+      "pdf_page": 163,
+      "folio": "154"
+    },
+    {
+      "level": 2,
+      "title": "基础软件与开源社区",
+      "pdf_page": 164,
+      "folio": "155"
+    },
+    {
+      "level": 2,
+      "title": "产业协作与规模应用",
+      "pdf_page": 165,
+      "folio": "156"
+    },
+    {
+      "level": 2,
+      "title": "开源评价与人才培养",
+      "pdf_page": 166,
+      "folio": "157"
+    },
+    {
+      "level": 1,
+      "title": "索引　概念与学理",
+      "pdf_page": 167,
+      "folio": "158"
+    },
+    {
+      "level": 2,
+      "title": "第一篇　国家战略",
+      "pdf_page": 167,
+      "folio": "158"
+    },
+    {
+      "level": 3,
+      "title": "第一章　开源让更多人有能力自主创新",
+      "pdf_page": 167,
+      "folio": "158"
+    },
+    {
+      "level": 3,
+      "title": "第二章　开源支撑自主可控的产业技术体系",
+      "pdf_page": 167,
+      "folio": "158"
+    },
+    {
+      "level": 3,
+      "title": "第三章　参与全球开源增强中国的国际竞争力",
+      "pdf_page": 167,
+      "folio": "158"
+    },
+    {
+      "level": 2,
+      "title": "第二篇　企业与产业",
+      "pdf_page": 168,
+      "folio": "159"
+    },
+    {
+      "level": 3,
+      "title": "第四章　持续投入让企业掌握技术选择权",
+      "pdf_page": 168,
+      "folio": "159"
+    },
+    {
+      "level": 3,
+      "title": "第五章　开源扩大市场，企业凭专长赢得回报",
+      "pdf_page": 168,
+      "folio": "159"
+    },
+    {
+      "level": 3,
+      "title": "第六章　参与开源让企业积累自主创新能力",
+      "pdf_page": 168,
+      "folio": "159"
+    },
+    {
+      "level": 2,
+      "title": "第三篇　中国实践与共同治理",
+      "pdf_page": 169,
+      "folio": "160"
+    },
+    {
+      "level": 3,
+      "title": "第七章　开放原子以共同规则增进跨企业互信",
+      "pdf_page": 169,
+      "folio": "160"
+    },
+    {
+      "level": 3,
+      "title": "第八章　开放原子推动开源成果走向规模应用",
+      "pdf_page": 169,
+      "folio": "160"
+    },
+    {
+      "level": 3,
+      "title": "第九章　开放原子以专业运营支持开源生态持续发展",
+      "pdf_page": 169,
+      "folio": "160"
+    }
+  ],
+  "links": {
+    "internal": 634,
+    "external": 447,
+    "total": 1081
+  },
+  "changes": {
+    "baseline": "全书准定稿 v1.0 · 第一章精修合订评审稿",
+    "input_sha256": "6a066fd4dc76841956a285d8a573796363513cf2f4ae844d095a3f913e46a8e9",
+    "file": "COSP-20261229-v1.1-changes.pdf",
+    "pages": 40,
+    "entries": 132,
+    "table": "changes.md",
+    "data": "changes.json"
+  },
+  "files": [
+    {
+      "path": "COSP-20261229-v1.1.pdf",
+      "bytes": 11685213,
+      "sha256": "9049786d33e7c08c1d76aecfb8504f5dac31f255cb0ab63425f49bbeab32926e"
+    },
+    {
+      "path": "COSP-20261229-v1.1-changes.pdf",
+      "bytes": 1068859,
+      "sha256": "44c41e2ac43c21ec19c0bf7d7d9d032bf6095d697c251e337e60b710b722a5ec"
+    },
+    {
+      "path": "pages.json",
+      "bytes": 631732,
+      "sha256": "5471e9bb35981e72648485b628edbec2fb6bf8d3ba311988def4d83c82fe53fc"
+    },
+    {
+      "path": "full.md",
+      "bytes": 450777,
+      "sha256": "afd714af6009eca30e84c522d4796b638f60f53337558efc771e9f748bb131f4"
+    },
+    {
+      "path": "changes.md",
+      "bytes": 96365,
+      "sha256": "b801afda2fc5c7f5d9d4db0a19cc9f90c92e3699fce8721e6d3ae552f6c681a7"
+    },
+    {
+      "path": "changes.json",
+      "bytes": 94990,
+      "sha256": "c5777abe67b635fba4f970b4580fe3e4798438eb07f9bb281478510561c3fcaf"
+    },
+    {
+      "path": "original/COSP-20261229-v1.1.pdf.001",
+      "bytes": 12000000,
+      "sha256": "dfb1d4f54c8bce933c8da15b58a0a0482c1466add272a703872e7dd0ef683b24"
+    },
+    {
+      "path": "original/COSP-20261229-v1.1.pdf.002",
+      "bytes": 12000000,
+      "sha256": "42115ac4a17d9abf3fb8879552352271ced8663e461c2e6d25e02c8f1cfa4769"
+    },
+    {
+      "path": "original/COSP-20261229-v1.1.pdf.003",
+      "bytes": 11999988,
+      "sha256": "b479bc5fe0d26f02437ba24074e9d3ea969e72170f5a89d8dcebd1df9c8cdd9a"
+    }
+  ]
+}
