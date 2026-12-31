@@ -6,13 +6,15 @@
 
 本次合卷共 68 页。[写给读者](editions/2026-12-29/front-part-01-v3/full.md#pix)恢复《全书整合评审稿》原页，其他 67 页沿用[上一版](editions/2026-12-28/front-part-01-v2/README.md)。[第一章](editions/2026-12-29/front-part-01-v3/full.md#p2)讲使用者怎样成为自主创新的发起者，[第二章](editions/2026-12-29/front-part-01-v3/full.md#p19)讲产业共同依靠的技术怎样长期供给，[第三章](editions/2026-12-29/front-part-01-v3/full.md#p37)讲中国的创造怎样成为各国同行继续创新的起点。下列单行样章与原验收稿保留原页码。
 
-**第一章　开源让更多人有能力自主创新　·　2026 年 12 月 28 日编写基线　·　17 页**
+**第一章　开源让更多人有能力自主创新　·　2026 年 12 月 29 日文字润色验收稿　·　17 页**
 
-[样章 PDF](editions/2026-12-28/chapter-01-v2/COSP-20261228-C01-v2.pdf)　·　[逐页正文](editions/2026-12-28/chapter-01-v2/chapter.md)　·　[数说开源](editions/2026-12-28/chapter-01-v2/chapter.md#p16)　·　[本章结论](editions/2026-12-28/chapter-01-v2/chapter.md#p18)　·　[版本与编写说明](editions/2026-12-28/chapter-01-v2/README.md)
+[样章 PDF](editions/2026-12-29/chapter-01-v3/COSP-20261229-C01-v3.pdf)　·　[逐页正文](editions/2026-12-29/chapter-01-v3/chapter.md)　·　[数说开源](editions/2026-12-29/chapter-01-v3/chapter.md#p16)　·　[本章结论](editions/2026-12-29/chapter-01-v3/chapter.md#p18)　·　[版本与编写说明](editions/2026-12-29/chapter-01-v3/README.md)
 
 > 一项开源成果所能支持的创新，可以超出原有合作的范围。国家发展开源的一项战略意义，就在于让更多使用者有机会成为自主创新的发起者。
 
-第一章以本次单行样章为准，保留合订稿印刷页码 2—18。第二讲从生产中的发现讲到共同选题。第三讲以人的成长收束，第 16 页说明开源协作平台在国家创新体系中的作用。[上一版单行样章](editions/2026-12-28/chapter-01/README.md)和下列卷首与第一篇验收稿仍保留原页码，引用时请注明版本。
+**第一章文字以单行样章为准。** 本次修订保留原书第 2—18 页。与[上一版](editions/2026-12-28/chapter-01-v2/README.md)相比，12 页有 18 处文字调整。上列合卷保留当时原貌，后续合卷采用新样章。
+
+[逐处对照](editions/2026-12-29/chapter-01-v3/changes.md)　·　[COSP 中文通识写作与润色](.agents/skills/cosp-chinese-writing/SKILL.md)　·　[编写宪法](docs/constitution.md)　·　[编写基线](docs/writing-baseline.md)
 
 ## 卷首与第一篇　国家战略　·　2026 年 12 月 28 日验收　·　39 页
 
@@ -23,7 +25,7 @@
 | 篇章 | 读者面临的选择 | 当前入口 |
 | --- | --- | --- |
 | [卷首](editions/2026-12-28/front-part-01/full.md#pi) | 为什么从开源看自主创新、产业发展与共同治理？ | [前言](editions/2026-12-28/front-part-01/full.md#piii) · [全书目录](editions/2026-12-28/front-part-01/full.md#pvi) · [写给读者](editions/2026-12-28/front-part-01/full.md#pviii) |
-| 第一篇　国家战略 | 国家为什么要大力发展开源？ | [第一章现行样章](editions/2026-12-28/chapter-01-v2/chapter.md#p2) · [第二章](editions/2026-12-28/front-part-01/full.md#p12) · [第三章](editions/2026-12-28/front-part-01/full.md#p20) |
+| 第一篇　国家战略 | 国家为什么要大力发展开源？ | [第一章现行样章](editions/2026-12-29/chapter-01-v3/chapter.md#p2) · [第二章](editions/2026-12-28/front-part-01/full.md#p12) · [第三章](editions/2026-12-28/front-part-01/full.md#p20) |
 | 第二篇　企业与产业 | 企业为什么要持续投入开源？ | [第四至六章编写分工](workbench/next-six.md#c4) |
 | 第三篇　中国实践与共同治理 | 为什么需要依托开放原子共建开源生态？ | [第七至九章编写分工](workbench/next-six.md#c7) |
 

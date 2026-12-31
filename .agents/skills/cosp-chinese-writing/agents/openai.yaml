@@ -1,0 +1,4 @@
+interface:
+  display_name: "COSP 中文通识写作与润色"
+  short_description: "面向非技术背景决策者，写清开源主张、判断依据和人的选择，保护已验收文字。"
+  default_prompt: "请用 $cosp-chinese-writing 审读这份通识稿，保留术语、证据和作者语气，交付清稿和逐处对照。"

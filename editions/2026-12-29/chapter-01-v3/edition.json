@@ -1,0 +1,175 @@
+{
+  "edition": "COSP-20261229-C01-v3",
+  "title": "开源通识读本",
+  "variant": "三篇九章本 · 第一篇 国家战略 · 第一章 开源让更多人有能力自主创新",
+  "date": "2026-12-29",
+  "status": "第一章文字润色验收稿 · 编写与排版基线",
+  "file": "COSP-20261229-C01-v3.pdf",
+  "pages": 17,
+  "folios": [
+    2,
+    18
+  ],
+  "sha256": "021c1a2e06f10a1cc6033440ba9c63e4bfbcf1c3d596d0fe6fc413563c8bd888",
+  "bytes": 2604928,
+  "text": "chapter.md",
+  "text_sha256": "785babc4563328646f968d54ba66d080070857428fa88b4a1372ec794e68b1e6",
+  "data": "pages.json",
+  "data_sha256": "a3d253dd1426e9c463e13e0e35d133ed1c82d0dffdcde0c0587f0e33a87d523f",
+  "counts": {
+    "chapter": 1,
+    "lesson": 3,
+    "section": 9,
+    "concept": 9,
+    "theory": 6,
+    "feature": 3,
+    "conclusion": 1
+  },
+  "bookmarks": [
+    {
+      "level": 1,
+      "title": "第一章　开源让更多人有能力自主创新",
+      "pdf_page": 1,
+      "folio": "2"
+    },
+    {
+      "level": 2,
+      "title": "第一讲　开源扩大了自主创新的空间",
+      "pdf_page": 2,
+      "folio": "3"
+    },
+    {
+      "level": 3,
+      "title": "一、芯片的研制者怎样成了操作系统的改进者",
+      "pdf_page": 2,
+      "folio": "3"
+    },
+    {
+      "level": 3,
+      "title": "二、一个行业急需的改进，能不能先用起来",
+      "pdf_page": 3,
+      "folio": "4"
+    },
+    {
+      "level": 3,
+      "title": "三、让一家企业的改进成为同行的积累",
+      "pdf_page": 4,
+      "folio": "5"
+    },
+    {
+      "level": 3,
+      "title": "开源简史　开源五十年　从分享程序到共同维护",
+      "pdf_page": 5,
+      "folio": "6"
+    },
+    {
+      "level": 3,
+      "title": "开源简史　让后来的人有权改，也有办法一起改",
+      "pdf_page": 6,
+      "folio": "7"
+    },
+    {
+      "level": 2,
+      "title": "第二讲　开源协作让产业需求牵引科研攻关",
+      "pdf_page": 7,
+      "folio": "8"
+    },
+    {
+      "level": 3,
+      "title": "一、生产中的发现怎样成为共同的研究课题",
+      "pdf_page": 7,
+      "folio": "8"
+    },
+    {
+      "level": 3,
+      "title": "二、企业参与联合攻关，从共同选题开始",
+      "pdf_page": 9,
+      "folio": "10"
+    },
+    {
+      "level": 3,
+      "title": "三、让生产中的发现改变研究方向",
+      "pdf_page": 10,
+      "folio": "11"
+    },
+    {
+      "level": 3,
+      "title": "政策对读　把开放研究成果同开放应用场景联系起来",
+      "pdf_page": 11,
+      "folio": "12"
+    },
+    {
+      "level": 2,
+      "title": "第三讲　开源让一次突破带动更多探索",
+      "pdf_page": 12,
+      "folio": "13"
+    },
+    {
+      "level": 3,
+      "title": "一、从开源鸿蒙出发，走进矿井和隧道",
+      "pdf_page": 12,
+      "folio": "13"
+    },
+    {
+      "level": 3,
+      "title": "二、AI 卫星与太空算力，天地之间怎样分工",
+      "pdf_page": 13,
+      "folio": "14"
+    },
+    {
+      "level": 3,
+      "title": "三、从“一生一芯”看一次合作留下了什么",
+      "pdf_page": 14,
+      "folio": "15"
+    },
+    {
+      "level": 3,
+      "title": "数说开源　从三张地图看中国开源的世界位置",
+      "pdf_page": 15,
+      "folio": "16"
+    },
+    {
+      "level": 3,
+      "title": "数说开源　同一项改进，在三张图上怎样留下记录",
+      "pdf_page": 16,
+      "folio": "17"
+    },
+    {
+      "level": 2,
+      "title": "本章结论　把产业优势转化为自主创新优势",
+      "pdf_page": 17,
+      "folio": "18"
+    }
+  ],
+  "prior_edition": "COSP-20261228-C01-v2",
+  "prior_folios": [
+    2,
+    18
+  ],
+  "data_note": "第 16 页分列全球报告年度与中国年末跨平台数据。以报告中其他国家的数值为参照，计入 AtomGit 补充量后，我国活跃账号、开发者贡献、项目影响力三项均居第二位。前两项由第三位变为第二位，项目影响力原列第二位。图示比较保留其他国家的报告期数据，不代表同一统计期的年末全球排名。",
+  "change_log": "changes.json",
+  "change_log_sha256": "48881c70ccdc3e52c9047d68f44839ef14fb109c6013b669f0da020f62f74b28",
+  "changed_paragraphs": 18,
+  "changed_folios": [
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17
+  ],
+  "unchanged_folios": [
+    2,
+    6,
+    7,
+    16,
+    18
+  ],
+  "links": 21
+}
