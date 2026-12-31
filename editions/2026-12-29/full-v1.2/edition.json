@@ -12,11 +12,10 @@
       "original/COSP-20261229-v1.2.pdf.001",
       "original/COSP-20261229-v1.2.pdf.002",
       "original/COSP-20261229-v1.2.pdf.003"
-    ]
+    ],
+    "storage": "external"
   },
-  "file": "COSP-20261229-v1.2.pdf",
-  "sha256": "38fb091930fff4821ed7623283d4d738752a32ca9d13aaecb987d01aae0c0b1c",
-  "file_purpose": "单文件阅读版。制版或继续校订请用 restore.py 复原交付原件。",
+  "external_print_sha256": "38fb091930fff4821ed7623283d4d738752a32ca9d13aaecb987d01aae0c0b1c",
   "pages": 169,
   "front": [
     "i",
@@ -1276,24 +1275,19 @@
   },
   "files": [
     {
-      "path": "COSP-20261229-v1.2.pdf",
-      "bytes": 11758405,
-      "sha256": "38fb091930fff4821ed7623283d4d738752a32ca9d13aaecb987d01aae0c0b1c"
-    },
-    {
       "path": "README.md",
-      "bytes": 2520,
-      "sha256": "f30f0ef5b4321670b239b7565a2088cf100afd5c6b33e2f47b20800a8972dbc4"
+      "bytes": 2109,
+      "sha256": "65ba4a2eeb9f03525e92a3916427baf1b57128f43cf7c6ecccdc2439217ca4bc"
     },
     {
       "path": "restore.py",
-      "bytes": 1440,
-      "sha256": "9c2356f5eefdfa814bc79b8d21b5026a792114bcfe47536632b023780449fb7f"
+      "bytes": 1674,
+      "sha256": "ef7d70a26a9fcaff26ebb4b6cdc1ae2f4b0e8c6ac41027fb7e87fefaa6df9747"
     },
     {
       "path": "full.md",
-      "bytes": 451229,
-      "sha256": "c9b683db519a4e4f4863ad95a644e36efd71fa33465e59186dd3217678fe7196"
+      "bytes": 445378,
+      "sha256": "e7c54e05e4facaa2e2669aae205a208ae0b0204a66d62600c4070ecac5fe3e4b"
     },
     {
       "path": "pages.json",
@@ -1302,28 +1296,30 @@
     },
     {
       "path": "changes.md",
-      "bytes": 13833,
-      "sha256": "8b394d52abe104cc9209479f2ba9aa9ea1d56fda82619e3c5be8b115f6031d44"
+      "bytes": 13755,
+      "sha256": "bce613db478fd7569c1f25691c6b06dbeb3a2cbabd1211beef7dc185378c0aa6"
     },
     {
       "path": "changes.json",
       "bytes": 27467,
       "sha256": "7df801cfc9064ca402c9d8cd53d88527841dedf72193f8f21eeff228d161c319"
-    },
-    {
+    }
+  ],
+  "external_parts": {
+    "original/COSP-20261229-v1.2.pdf.001": {
       "path": "original/COSP-20261229-v1.2.pdf.001",
       "bytes": 12000000,
       "sha256": "cfb74b182f35e3baa4d11c00faac9f38592d05dc8f328b4da45453571961d89c"
     },
-    {
+    "original/COSP-20261229-v1.2.pdf.002": {
       "path": "original/COSP-20261229-v1.2.pdf.002",
       "bytes": 12000000,
       "sha256": "8fe0caea894ca6312ee1c80b8f74a137cfc2529351f4217aa86abd90f751ecae"
     },
-    {
+    "original/COSP-20261229-v1.2.pdf.003": {
       "path": "original/COSP-20261229-v1.2.pdf.003",
       "bytes": 11935130,
       "sha256": "fb0c74706f153860b0785a1946203b703a7567ecb065a882cbac517e8df02ecf"
     }
-  ]
+  }
 }

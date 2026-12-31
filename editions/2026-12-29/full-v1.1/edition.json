@@ -12,11 +12,10 @@
       "original/COSP-20261229-v1.1.pdf.001",
       "original/COSP-20261229-v1.1.pdf.002",
       "original/COSP-20261229-v1.1.pdf.003"
-    ]
+    ],
+    "storage": "external"
   },
-  "file": "COSP-20261229-v1.1.pdf",
-  "sha256": "9049786d33e7c08c1d76aecfb8504f5dac31f255cb0ab63425f49bbeab32926e",
-  "file_purpose": "单文件阅读版，合并内嵌字体并清理未用字形。验收原件按 original.parts 所列顺序连接。",
+  "external_print_sha256": "9049786d33e7c08c1d76aecfb8504f5dac31f255cb0ab63425f49bbeab32926e",
   "pages": 169,
   "front": [
     "i",
@@ -1266,23 +1265,13 @@
   "changes": {
     "baseline": "全书准定稿 v1.0 · 第一章精修合订评审稿",
     "input_sha256": "6a066fd4dc76841956a285d8a573796363513cf2f4ae844d095a3f913e46a8e9",
-    "file": "COSP-20261229-v1.1-changes.pdf",
     "pages": 40,
     "entries": 132,
     "table": "changes.md",
-    "data": "changes.json"
+    "data": "changes.json",
+    "external_print_sha256": "44c41e2ac43c21ec19c0bf7d7d9d032bf6095d697c251e337e60b710b722a5ec"
   },
   "files": [
-    {
-      "path": "COSP-20261229-v1.1.pdf",
-      "bytes": 11685213,
-      "sha256": "9049786d33e7c08c1d76aecfb8504f5dac31f255cb0ab63425f49bbeab32926e"
-    },
-    {
-      "path": "COSP-20261229-v1.1-changes.pdf",
-      "bytes": 1068859,
-      "sha256": "44c41e2ac43c21ec19c0bf7d7d9d032bf6095d697c251e337e60b710b722a5ec"
-    },
     {
       "path": "pages.json",
       "bytes": 631732,
@@ -1290,33 +1279,35 @@
     },
     {
       "path": "full.md",
-      "bytes": 450777,
-      "sha256": "afd714af6009eca30e84c522d4796b638f60f53337558efc771e9f748bb131f4"
+      "bytes": 444926,
+      "sha256": "047ea88d62135d4ac80d07bdc9e0d6fbc33ccfef5c6e75dd6012ecc4169377b9"
     },
     {
       "path": "changes.md",
-      "bytes": 96365,
-      "sha256": "b801afda2fc5c7f5d9d4db0a19cc9f90c92e3699fce8721e6d3ae552f6c681a7"
+      "bytes": 96263,
+      "sha256": "906d5941a9cb86718e9d774f1a76950643a634f86cdd23a1d8c63275fbf43e8e"
     },
     {
       "path": "changes.json",
       "bytes": 94990,
       "sha256": "c5777abe67b635fba4f970b4580fe3e4798438eb07f9bb281478510561c3fcaf"
-    },
-    {
+    }
+  ],
+  "external_parts": {
+    "original/COSP-20261229-v1.1.pdf.001": {
       "path": "original/COSP-20261229-v1.1.pdf.001",
       "bytes": 12000000,
       "sha256": "dfb1d4f54c8bce933c8da15b58a0a0482c1466add272a703872e7dd0ef683b24"
     },
-    {
+    "original/COSP-20261229-v1.1.pdf.002": {
       "path": "original/COSP-20261229-v1.1.pdf.002",
       "bytes": 12000000,
       "sha256": "42115ac4a17d9abf3fb8879552352271ced8663e461c2e6d25e02c8f1cfa4769"
     },
-    {
+    "original/COSP-20261229-v1.1.pdf.003": {
       "path": "original/COSP-20261229-v1.1.pdf.003",
       "bytes": 11999988,
       "sha256": "b479bc5fe0d26f02437ba24074e9d3ea969e72170f5a89d8dcebd1df9c8cdd9a"
     }
-  ]
+  }
 }

@@ -2,7 +2,7 @@
 
 先读[编写宪法](docs/constitution.md)、[基金会需求](docs/foundation-brief.md)和[编写基线](docs/writing-baseline.md)。本轮采用 2026 年 12 月 31 日归档的[讲读版专家终审稿](editions/2026-12-31/lecture-240/README.md)，全书三篇九章二十七讲，原开本和 A4 各 240 页。封面、题句页之后为书内第 1—238 页。
 
-用[逐页全文](editions/2026-12-31/lecture-240/full.md)查找原句，用[印样](editions/2026-12-31/lecture-240/COSP-20261231-240.pdf)核对图表和分页。核对原始字节见[复原说明](editions/2026-12-31/lecture-240/README.md#restore)。新稿另存，在[排版源稿](editions/2026-12-31/lecture-240/source/README.md)中编辑，保留归档文件。书内页码与源稿单元号分别记录。
+用[逐页全文](editions/2026-12-31/lecture-240/full.md)查找原句，按仓外印样核对图表和分页。新稿另存，在[排版源稿](editions/2026-12-31/lecture-240/source/README.md)中编辑，保留归档文件。书内页码与源稿单元号分别记录。PDF 文件、原件分卷和含 PDF 的压缩包均不入库。
 
 本版保留[前言](editions/2026-12-31/lecture-240/full.md#p1)、[写给读者](editions/2026-12-31/lecture-240/full.md#p5)和[目录](editions/2026-12-31/lecture-240/full.md#p6)。[第一章第 12—34 页](editions/2026-12-31/lecture-240/full.md#p12)为样章。对照[九章对读](editions/2026-12-31/lecture-240/full.md#p9)、[再论开源](editions/2026-12-31/lecture-240/full.md#p219)、[结语](editions/2026-12-31/lecture-240/full.md#p225)、[参考文献](editions/2026-12-31/lecture-240/full.md#p226)和[索引](editions/2026-12-31/lecture-240/full.md#p235)检查全书。早期[主张](book/claims.md)、[三级目录](book/outline.md)和[工作本](workbench/README.md)仅供回查。编写、润色与对照时参看 [COSP 中文通识写作与润色](.agents/skills/cosp-chinese-writing/SKILL.md)。
 

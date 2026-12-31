@@ -3,8 +3,7 @@
   "title": "开源通识读本　全球视野下的中国开源之路",
   "variant": "三篇九章印刷本",
   "date": "2026-12-26",
-  "file": "COSP-20261226-100.pdf",
-  "sha256": "99483050fc01e9c8ff2f7603389b965a088d998ba2b666f57f525f4b4344e6b1",
+  "external_print_sha256": "99483050fc01e9c8ff2f7603389b965a088d998ba2b666f57f525f4b4344e6b1",
   "pages": 100,
   "counts": {
     "parts": 3,

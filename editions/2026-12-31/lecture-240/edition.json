@@ -18,10 +18,6 @@
     238
   ],
   "offset": 2,
-  "pdf": {
-    "original_format": "COSP-20261231-240.pdf",
-    "a4_duplex": "COSP-20261231-240-A4.pdf"
-  },
   "counts": {
     "parts": 3,
     "chapters": 9,
@@ -278,7 +274,8 @@
         "bytes": 32403972,
         "sha256": "b24016be1579ead028773dc90f9554d4b16ba55b500bf28d42b0754868e4f2cb"
       }
-    ]
+    ],
+    "storage": "external"
   },
   "files": [
     {
@@ -292,19 +289,9 @@
       "sha256": "493ca857c8f01cf49869994f14773b30c876e6cf366d2f83c34cf030d82d9831"
     },
     {
-      "path": "COSP-20261231-240-A4.pdf",
-      "bytes": 11672604,
-      "sha256": "4719fbd59d12fc93fbd23f2fb1749dd7445ffb5b2425adcecf11ec9c0b631fbc"
-    },
-    {
-      "path": "COSP-20261231-240.pdf",
-      "bytes": 11575519,
-      "sha256": "392ba048844c8fbeba633fea95b5a71720736ab60fd6698d1c1e95321ae22d85"
-    },
-    {
       "path": "README.md",
-      "bytes": 6716,
-      "sha256": "4a39a15470d6c66c8588025f1a189dd12e9cfd8a70aab15713d1fb83d842dd91"
+      "bytes": 5023,
+      "sha256": "95120def0046ffbb7e8f16b30fd6c63db6d414063f8e4732ae90e37310df1765"
     },
     {
       "path": "cover.png",
@@ -322,24 +309,9 @@
       "sha256": "139134726c3f0b6823805221673df91746985b4343a245bb91880a110c5f5da7"
     },
     {
-      "path": "original/lecture-240.tar.xz.001",
-      "bytes": 11250000,
-      "sha256": "c89397630a91da054c9287c05bde662e795f31c9c180d13564bd00c74b73708e"
-    },
-    {
-      "path": "original/lecture-240.tar.xz.002",
-      "bytes": 11250000,
-      "sha256": "2d7cb51c75de4527afda387871f27bd382374437120bb723c1fa9e18b4a72c73"
-    },
-    {
-      "path": "original/lecture-240.tar.xz.003",
-      "bytes": 6530388,
-      "sha256": "6418eceef0c12e55cc5f25891ff277822b12513804cb76bc4b10a4da950719cd"
-    },
-    {
       "path": "restore.py",
-      "bytes": 2462,
-      "sha256": "ad6500c25904867e615d5e4e3442cce88cdf5197e4e41af80bc6498d427a65d1"
+      "bytes": 2855,
+      "sha256": "70d9aea717f917678ec7207a15fb267ecf8ee05105a84e4a2d42238b22545248"
     },
     {
       "path": "source/.gitignore",
@@ -348,8 +320,8 @@
     },
     {
       "path": "source/README.md",
-      "bytes": 2799,
-      "sha256": "2d6615e4e4fb78f68bd08cef315aa11be0453d7a9a6a0dddd2d7e9020b70fe2e"
+      "bytes": 2792,
+      "sha256": "6712c12b99e5dca1017550d45e5ab04bbad35aa5633b7591de3458395d9d86d4"
     },
     {
       "path": "source/art/CormorantGaramond_700Bold.ttf",
@@ -408,8 +380,8 @@
     },
     {
       "path": "source/build.py",
-      "bytes": 4570,
-      "sha256": "04b97fb26bb44cb3ec65b06a1aa5b827cbc9fe84c954bb30200bf8d1aff56543"
+      "bytes": 3815,
+      "sha256": "e75a071bd21618b867751b4c02e2b7484645c02cc41e018824f8da6dcd64ef67"
     },
     {
       "path": "source/deep/bibliography.json",
@@ -541,5 +513,22 @@
       "bytes": 4195,
       "sha256": "3248998bb222a440e703108c9902d2ed2f44a72266497f41aa0e91178351a9b6"
     }
-  ]
+  ],
+  "external_parts": {
+    "original/lecture-240.tar.xz.001": {
+      "path": "original/lecture-240.tar.xz.001",
+      "bytes": 11250000,
+      "sha256": "c89397630a91da054c9287c05bde662e795f31c9c180d13564bd00c74b73708e"
+    },
+    "original/lecture-240.tar.xz.002": {
+      "path": "original/lecture-240.tar.xz.002",
+      "bytes": 11250000,
+      "sha256": "2d7cb51c75de4527afda387871f27bd382374437120bb723c1fa9e18b4a72c73"
+    },
+    "original/lecture-240.tar.xz.003": {
+      "path": "original/lecture-240.tar.xz.003",
+      "bytes": 6530388,
+      "sha256": "6418eceef0c12e55cc5f25891ff277822b12513804cb76bc4b10a4da950719cd"
+    }
+  }
 }

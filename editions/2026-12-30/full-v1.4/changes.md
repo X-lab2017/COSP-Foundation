@@ -2,7 +2,7 @@
 
 <a id="overview"></a>
 
-[全书清稿](full.md)　·　[整书 PDF](COSP-20261230-v1.4.pdf)　·　[改段上下文](review/context.md)　·　[文字底本](review/before.md)　·　[离线对照包](COSP-20261230-v1.4-review.zip)
+[全书清稿](full.md)　·　[改段上下文](review/context.md)　·　[文字底本](review/before.md)　·　[离线对照包](COSP-20261230-v1.4-review.zip)
 
 本表从六份底稿合并后的文字出发，列出 75 处正文修改和 5 处选读指引调整。每项可对照清稿和本版页样。分章修订及目录重排等工作另见[逐页来源](review/folios.csv)。
 

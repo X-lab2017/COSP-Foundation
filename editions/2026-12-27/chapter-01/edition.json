@@ -7,9 +7,9 @@
   "body_characters": 6708,
   "file_sha256": {
     "COSP-20261227-C01.docx": "7f2e6260af3a6504e95b88b3f32582c79859cea465f24dec5dcff75494d62d8b",
-    "COSP-20261227-C01.pdf": "f0a49bb7d13eebad6f5674013ee9f287f74cde448b5b5e6d3e873b788b9f6bbb",
-    "README.md": "12ca17793cf0ac79d446b5683e7e8582387b873c4918da49a3b4d16a10160aa1",
+    "README.md": "8cdb7608d050d205a50fb56dc16b28894ea452983923791338c35138dd156815",
     "chapter.json": "79e95ad3ebd9353609f5c9026fac99752b5407f468773fe01cb26bcbe29af49a",
     "chapter.md": "dd264b80d0b24f7db875601d14717aee23e79ff7b256455de435c1bbdae3b9a1"
-  }
+  },
+  "external_print_sha256": "f0a49bb7d13eebad6f5674013ee9f287f74cde448b5b5e6d3e873b788b9f6bbb"
 }

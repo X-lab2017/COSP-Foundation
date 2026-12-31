@@ -2,7 +2,7 @@
 
 **现行底本　[讲读版专家终审稿](../editions/2026-12-31/lecture-240/README.md)　·　2026 年 12 月 31 日归档　·　240 页**
 
-[全书目录](../editions/2026-12-31/lecture-240/full.md#p6)　·　[逐页全文](../editions/2026-12-31/lecture-240/full.md)　·　[概念与学理索引](../editions/2026-12-31/lecture-240/full.md#p235)　·　[印样](../editions/2026-12-31/lecture-240/COSP-20261231-240.pdf)　·　[排版源稿](../editions/2026-12-31/lecture-240/source/README.md)　·　[编写宪法](constitution.md)　·　[基金会需求](foundation-brief.md)
+[全书目录](../editions/2026-12-31/lecture-240/full.md#p6)　·　[逐页全文](../editions/2026-12-31/lecture-240/full.md)　·　[概念与学理索引](../editions/2026-12-31/lecture-240/full.md#p235)　·　[排版源稿](../editions/2026-12-31/lecture-240/source/README.md)　·　[编写宪法](constitution.md)　·　[基金会需求](foundation-brief.md)
 
 评审记录注明版名、书内页码、原句和修改理由。改稿时另开新版本，保留原件。需要核实共同事实或概念时，依[两版分工](constitution.md#讲读版与研读版)与研读版对读。下文链接到 2026 年 12 月 30 日 [v1.4](../editions/2026-12-30/full-v1.4/README.md)及更早单行稿的段落，均为当时的编校实例，页码仅在所引版本内有效。[章稿工作单](templates/chapter.md)　·　[版式说明](typesetting.md)
 

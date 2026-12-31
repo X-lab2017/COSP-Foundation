@@ -4,7 +4,6 @@
   "variant": "三篇九章本 · 卷首与第一篇 国家战略",
   "date": "2026-12-28",
   "status": "统稿精修评审稿",
-  "file": "COSP-20261228-P01-v2.pdf",
   "pages": 68,
   "front": [
     "i",
@@ -14,10 +13,9 @@
     1,
     55
   ],
-  "sha256": "a4542a7705a1db9a5372668097c6c48869e66936f44175f12f4c23323fe87cb7",
-  "bytes": 8472539,
+  "external_print_sha256": "a4542a7705a1db9a5372668097c6c48869e66936f44175f12f4c23323fe87cb7",
   "text": "full.md",
-  "text_sha256": "2d8f420c72c17ae4f682bc0f19ff3685b01663875976a819fe00eb51bec0c806",
+  "text_sha256": "91b2b2a587679391a53299bb81c1f760b65ee8f01c1476416ea98ee5f266e53f",
   "data": "pages.json",
   "data_sha256": "96705dba623b2e18bb6e861b04d909b62da3b75d067c9c9d923f4c5a607de1d3",
   "chapter_ranges": [

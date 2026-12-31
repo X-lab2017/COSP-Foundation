@@ -2,7 +2,7 @@
 
 **三篇九章印刷本**　·　COSP-20261226-100　·　2026 年 12 月 26 日
 
-[在线阅读](https://will-ww.github.io/COSP-Book/reading/strategy/)　·　[原版 PDF](COSP-20261226-100.pdf)　·　[逐页全文](full.md)　·　[印本书签与文件校验值](edition.json)
+[在线阅读](https://will-ww.github.io/COSP-Book/reading/strategy/)　·　[逐页全文](full.md)　·　[印本书签与版本记录](edition.json)
 
 全书 100 页，A4 双面长边翻页。27 节正文与 35 页概念和学理研读相互参照。电子版沿用纸本页码，知识总图、知识树、篇首导读和章图共 15 页，保留原图并附可检索的文字。
 
@@ -110,4 +110,4 @@
 
 [五篇十六章合订本](https://will-ww.github.io/COSP-Book/reading/)（COSP-20261225-308）另有 49 节、148 目及独立的页码和书签。查阅该版请使用[原版目录](https://github.com/will-ww/COSP-Book/blob/main/book/current/workbook.md)。
 
-印刷本 PDF 的 SHA-256 为 `99483050fc01e9c8ff2f7603389b965a088d998ba2b666f57f525f4b4344e6b1`。
+印刷本的页码和书签留作版本核对，印样在仓外保管。

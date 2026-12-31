@@ -14,27 +14,14 @@ import fitz
 HERE = Path(__file__).resolve().parent
 BUILD = HERE / "build"
 LOGS = HERE / "logs"
-BASE = HERE.parents[2] / "2026-12-30" / "full-v1.4"
-BASE_NAME = "开源通识读本_全书精修合订评审稿.pdf"
 BASE_SHA = "1fc03832e481dfb6e11a386eb0524d7818f0798f6db749810503458dd9fdd0aa"
 EDITIONS = ("开源通识读本_专家终审打印本.pdf", "开源通识读本_专家终审_A4双面打印.pdf")
 
 
-def plate_source(explicit, temp):
-    source = explicit.resolve() if explicit else BASE / BASE_NAME
-    if not source.exists() and not explicit:
-        manifest = BASE / "edition.json"
-        if not manifest.is_file():
-            raise SystemExit("找不到同仓 v1.4 归档，请用 --base-pdf 指定母本原件。")
-        meta = json.loads(manifest.read_text(encoding="utf-8"))
-        source = temp / BASE_NAME
-        with source.open("wb") as out:
-            for i in range(1, 5):
-                name = f"original/COSP-20261230-v1.4.pdf.{i:03d}"
-                part = (BASE / name).read_bytes()
-                if hashlib.sha256(part).hexdigest() != meta["files"][name]["sha256"]:
-                    raise SystemExit(f"v1.4 分卷校验失败，请重新获取 {name}")
-                out.write(part)
+def plate_source(explicit):
+    if not explicit:
+        raise SystemExit("请用 --base-pdf 或 COSP_BASE_PDF 指定仓库外的 v1.4 原始印样。")
+    source = explicit.resolve()
     if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != BASE_SHA:
         raise SystemExit(f"请确认使用 v1.4 原件，预期 SHA-256 为 {BASE_SHA}")
     return source
@@ -61,16 +48,16 @@ def compare(pdf, reference):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-pdf", type=Path, default=os.environ.get("COSP_BASE_PDF"),
-                        help="指定 v1.4 原件，默认从同仓分卷临时恢复")
+                        help="指定仓库外的 v1.4 原件，也可设置 COSP_BASE_PDF")
     parser.add_argument("--compare", type=Path, help="两份讲读版原件所在目录，用于逐页比对")
     args = parser.parse_args()
     if args.compare and args.compare.resolve() == BUILD:
         parser.error("比对原件请放在 build 之外")
+    base = plate_source(args.base_pdf)
     BUILD.mkdir(exist_ok=True)
     LOGS.mkdir(exist_ok=True)
     with TemporaryDirectory(dir=BUILD) as work:
         temp = Path(work)
-        base = plate_source(args.base_pdf, temp)
         env = dict(os.environ, COSP_BASE_PDF=str(base), PYTHONUTF8="1")
         if env.get("COSP_FONTS"):
             env["COSP_FONTS"] = str(Path(env["COSP_FONTS"]).resolve())

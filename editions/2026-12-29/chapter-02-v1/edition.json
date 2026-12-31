@@ -4,16 +4,14 @@
   "variant": "三篇九章本 · 第一篇 国家战略 · 第二章　开源支撑自主可控的产业技术体系",
   "date": "2026-12-29",
   "status": "第二章文字润色验收稿",
-  "file": "COSP-20261229-C02-v1.pdf",
   "pages": 18,
   "folios": [
     19,
     36
   ],
-  "sha256": "7927e6edf6acc0a0493ab775b3a0df74e9b775726c9c94cd1faac78779fd1baa",
-  "bytes": 2108514,
+  "external_print_sha256": "7927e6edf6acc0a0493ab775b3a0df74e9b775726c9c94cd1faac78779fd1baa",
   "text": "chapter.md",
-  "text_sha256": "9b17bad8b4c625bda560973078e2caa47d609f4e77982b7e81a1ea513ef38f7b",
+  "text_sha256": "38ad84249400141446e06d1461701ecf0a7b24d38845cf1b8b5eceae063fdced",
   "data": "pages.json",
   "data_sha256": "931b7a6713242d1b3088974846b387f0956fb14b9d3e430df1404290957a87bd",
   "counts": {

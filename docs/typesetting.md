@@ -12,7 +12,7 @@
 <summary>展开历史版式参数与样章链接</summary>
 
 
-[编写基线](writing-baseline.md)　·　[验收 PDF](../editions/2026-12-28/front-part-01/COSP-20261228-P01.pdf)　·　[四页排版实样](templates/print-samples.html)　·　[配套样式](templates/reader.css)　·　[章稿工作单](templates/chapter.md)
+[编写基线](writing-baseline.md)　·　[验收文字稿](../editions/2026-12-28/front-part-01/full.md)　·　[四页排版实样](templates/print-samples.html)　·　[配套样式](templates/reader.css)　·　[章稿工作单](templates/chapter.md)
 
 **先保证从一段读到下一段，再安排边栏和图表。** 下列数值供第四至九章制作 A4 评审稿使用。除标明现行样章的链接外，页码均指卷首与第一篇验收稿版心下的页码。正式出版确定开本后，保留层级和相对疏密，重新试排。
 

@@ -4,7 +4,9 @@
 
 **三篇九章二十七讲　·　240 页　·　2026 年 12 月 31 日归档　·　专家终审稿**
 
-[完整归档](editions/2026-12-31/lecture-240/README.md)　·　[原开本 PDF](editions/2026-12-31/lecture-240/COSP-20261231-240.pdf)　·　[A4 双面打印 PDF](editions/2026-12-31/lecture-240/COSP-20261231-240-A4.pdf)　·　[逐页全文](editions/2026-12-31/lecture-240/full.md)　·　[原件与校验](editions/2026-12-31/lecture-240/README.md#restore)　·　[排版源稿与重建](editions/2026-12-31/lecture-240/source/README.md)
+[逐页全文](editions/2026-12-31/lecture-240/full.md)　·　[版本说明](editions/2026-12-31/lecture-240/README.md)　·　[排版源稿与重建](editions/2026-12-31/lecture-240/source/README.md)
+
+仓库保存文字稿、图版、排版源码和校验记录。PDF 印样及其分卷在仓库外管理。
 
 > 国家发展开源的一项战略意义，就在于让更多使用者有机会成为自主创新的发起者。
 
@@ -54,21 +56,21 @@
 
 | 部分 | 原书页码 | 阅读与核对 |
 | --- | --- | --- |
-| [前言　让开源成为中国创新的持久力量](editions/2026-12-29/preface-v1/preface.md) | iii—v | [PDF](editions/2026-12-29/preface-v1/COSP-20261229-PRE-v1.pdf)　·　[9 处修改](editions/2026-12-29/preface-v1/changes.md) |
-| [第一章　开源让更多人有能力自主创新](editions/2026-12-29/chapter-01-v3/chapter.md) | 2—18 | [PDF](editions/2026-12-29/chapter-01-v3/COSP-20261229-C01-v3.pdf)　·　[18 处修改](editions/2026-12-29/chapter-01-v3/changes.md) |
-| [第二章　开源支撑自主可控的产业技术体系](editions/2026-12-29/chapter-02-v1/chapter.md) | 19—36 | [PDF](editions/2026-12-29/chapter-02-v1/COSP-20261229-C02-v1.pdf)　·　[24 处修改](editions/2026-12-29/chapter-02-v1/changes.md) |
+| [前言　让开源成为中国创新的持久力量](editions/2026-12-29/preface-v1/preface.md) | iii—v | [9 处修改](editions/2026-12-29/preface-v1/changes.md) |
+| [第一章　开源让更多人有能力自主创新](editions/2026-12-29/chapter-01-v3/chapter.md) | 2—18 | [18 处修改](editions/2026-12-29/chapter-01-v3/changes.md) |
+| [第二章　开源支撑自主可控的产业技术体系](editions/2026-12-29/chapter-02-v1/chapter.md) | 19—36 | [24 处修改](editions/2026-12-29/chapter-02-v1/changes.md) |
 
 下列旧稿保留各自的文字和页码，供回查编写过程。现行稿见首页的 240 页讲读版。
 
 ## 卷首与第一篇　国家战略　·　统稿精修评审稿（卷首校订）　·　2026 年 12 月 29 日
 
-[评审 PDF](editions/2026-12-29/front-part-01-v3/COSP-20261229-P01-v3.pdf)　·　[逐页全文](editions/2026-12-29/front-part-01-v3/full.md)　·　[三章九讲](editions/2026-12-29/front-part-01-v3/full.md#pvi)　·　[概念与学理索引](editions/2026-12-29/front-part-01-v3/full.md#p55)　·　[统稿说明](editions/2026-12-29/front-part-01-v3/README.md)
+[逐页全文](editions/2026-12-29/front-part-01-v3/full.md)　·　[三章九讲](editions/2026-12-29/front-part-01-v3/full.md#pvi)　·　[概念与学理索引](editions/2026-12-29/front-part-01-v3/full.md#p55)　·　[统稿说明](editions/2026-12-29/front-part-01-v3/README.md)
 
 本次合卷共 68 页。[写给读者](editions/2026-12-29/front-part-01-v3/full.md#pix)恢复《全书整合评审稿》原页，其他 67 页沿用[上一版](editions/2026-12-28/front-part-01-v2/README.md)。[第一章](editions/2026-12-29/front-part-01-v3/full.md#p2)讲使用者怎样成为自主创新的发起者，[第二章](editions/2026-12-29/front-part-01-v3/full.md#p19)讲产业共同依靠的技术怎样长期供给，[第三章](editions/2026-12-29/front-part-01-v3/full.md#p37)讲中国的创造怎样成为各国同行继续创新的起点。下列单行样章与原验收稿保留原页码。
 
 **第一章　开源让更多人有能力自主创新　·　2026 年 12 月 29 日文字润色验收稿　·　17 页**
 
-[样章 PDF](editions/2026-12-29/chapter-01-v3/COSP-20261229-C01-v3.pdf)　·　[逐页正文](editions/2026-12-29/chapter-01-v3/chapter.md)　·　[数说开源](editions/2026-12-29/chapter-01-v3/chapter.md#p16)　·　[本章结论](editions/2026-12-29/chapter-01-v3/chapter.md#p18)　·　[版本与编写说明](editions/2026-12-29/chapter-01-v3/README.md)
+[逐页正文](editions/2026-12-29/chapter-01-v3/chapter.md)　·　[数说开源](editions/2026-12-29/chapter-01-v3/chapter.md#p16)　·　[本章结论](editions/2026-12-29/chapter-01-v3/chapter.md#p18)　·　[版本与编写说明](editions/2026-12-29/chapter-01-v3/README.md)
 
 > 一项开源成果所能支持的创新，可以超出原有合作的范围。国家发展开源的一项战略意义，就在于让更多使用者有机会成为自主创新的发起者。
 
@@ -78,7 +80,7 @@
 
 ## 卷首与第一篇　国家战略　·　2026 年 12 月 28 日验收　·　39 页
 
-[验收 PDF](editions/2026-12-28/front-part-01/COSP-20261228-P01.pdf)　·　[逐页全文](editions/2026-12-28/front-part-01/full.md)　·　[目录与版本说明](editions/2026-12-28/front-part-01/README.md)　·　[后两篇编写基线](docs/writing-baseline.md)
+[逐页全文](editions/2026-12-28/front-part-01/full.md)　·　[目录与版本说明](editions/2026-12-28/front-part-01/README.md)　·　[后两篇编写基线](docs/writing-baseline.md)
 
 用战略主张统领知识体系，让知识成为读者形成判断的依据。本书面向党政领导干部、央国企及行业龙头企业决策者，讨论怎样以开放合作赢得创新主动权。
 
@@ -105,7 +107,7 @@
 
 **三篇九章 · 27 节 · 54 目 · 100 页**　　2026 年 12 月 26 日
 
-[在线阅读](https://will-ww.github.io/COSP-Book/reading/strategy/)　·　[印刷本 PDF](editions/2026-12-26/strategy-100/COSP-20261226-100.pdf)　·　[逐页全文](editions/2026-12-26/strategy-100/full.md)　·　[目录与版本记录](editions/2026-12-26/strategy-100/README.md)　·　[开源知识库](https://will-ww.github.io/COSP-Book/)
+[在线阅读](https://will-ww.github.io/COSP-Book/reading/strategy/)　·　[逐页全文](editions/2026-12-26/strategy-100/full.md)　·　[目录与版本记录](editions/2026-12-26/strategy-100/README.md)　·　[开源知识库](https://will-ww.github.io/COSP-Book/)
 
 本册面向党政领导干部、央国企及行业龙头企业决策者，讨论怎样在开放合作中掌握创新主动权。沿着一项成果从开放到共同维护的过程，考察哪些工作值得国家长期支持，企业怎样保有技术选择权，各方怎样依托开源基金会建立可信赖的合作关系。
 
@@ -119,7 +121,7 @@
 
 ## 第一章单行样章　2026 年 12 月 27 日
 
-**[第一章　开源让更多人有能力自主创新](editions/2026-12-27/chapter-01/chapter.md)**　·　[打印 PDF](editions/2026-12-27/chapter-01/COSP-20261227-C01.pdf)　·　[可编辑 Word](editions/2026-12-27/chapter-01/COSP-20261227-C01.docx)　·　[编写与排版基线](editions/2026-12-27/chapter-01/README.md)
+**[第一章　开源让更多人有能力自主创新](editions/2026-12-27/chapter-01/chapter.md)**　·　[可编辑 Word](editions/2026-12-27/chapter-01/COSP-20261227-C01.docx)　·　[编写与排版基线](editions/2026-12-27/chapter-01/README.md)
 
 本章为三篇九章本逐章扩写的第一份定稿，单独编为第 1—8 页。其双面版式留作对照，后续章稿采用 12 月 28 日合订验收稿的连续排版。上列 100 页印刷本保留原貌。
 
@@ -129,7 +131,7 @@
 
 **基金会版　·　第三阶段编写基线　·　2026 年 12 月 25 日**
 
-[**正文试写 · 专家评审稿（PDF，49 页）**](editions/2026-12-25/stage-3/开源通识读本_基金会版_正文试写_专家评审稿.pdf)　｜　[**知识设计与逐章审读 · 编写组工作本（PDF，37 页）**](editions/2026-12-25/stage-3/开源通识读本_基金会版_知识设计与逐章审读_编写组工作本.pdf)
+[正文试写（49 页）](book/outline.md)　｜　[知识设计与逐章审读（37 页）](workbench/README.md)
 
 [前言](book/preface.md)　[战略框架](book/claims.md)　[知识导引](book/guide.md)　[三级目录](book/outline.md)　[结论](book/conclusion.md)　[工作本总目](workbench/README.md)　[基线说明](editions/2026-12-25/stage-3/README.md)
 
@@ -163,9 +165,9 @@
 
 | 早期稿件 | 归档文件 |
 | --- | --- |
-| 战略框架与全书纲目（49 页） | [PDF](editions/2026-12-25/开源通识读本_基金会版_战略框架与全书纲目_完整专家评审稿.pdf) |
-| 前言与三级目录（6 页） | [PDF](editions/2026-12-25/开源通识读本_前言与三级目录_评审稿.pdf)　[Word](editions/2026-12-25/开源通识读本_前言与三级目录_评审稿.docx) |
-| 顶层设计（8 页） | [PDF](editions/2026-12-25/开源通识读本_顶层设计_基金会讨论稿.pdf)　[Word](editions/2026-12-25/开源通识读本_顶层设计_基金会讨论稿.docx) |
+| 战略框架与全书纲目（49 页） | [战略框架](book/claims.md)　[全书纲目](book/outline.md) |
+| 前言与三级目录（6 页） | [Word](editions/2026-12-25/开源通识读本_前言与三级目录_评审稿.docx) |
+| 顶层设计（8 页） | [Word](editions/2026-12-25/开源通识读本_顶层设计_基金会讨论稿.docx) |
 
 早期试写曾从 [COSP-Book 的 308 页合订本](https://github.com/will-ww/COSP-Book/blob/5cddfe6abc3eb01751bea689ea98835d82057898/book/current/workbook.md)选编。[原读本与资料库](https://github.com/will-ww/COSP-Book)保留五篇十六章的完整知识体系。两版现行定位见上文。
 

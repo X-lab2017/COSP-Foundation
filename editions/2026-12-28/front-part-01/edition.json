@@ -4,12 +4,10 @@
   "variant": "三篇九章本 · 卷首与第一篇 · 国家战略",
   "date": "2026-12-28",
   "status": "本轮评审通过，第二、三篇仅列拟定篇目",
-  "file": "COSP-20261228-P01.pdf",
   "pages": 39,
-  "sha256": "22270692bb67efb591a1e55aeac9dde51c96e8ec835b352c14b669ff698b62ed",
-  "bytes": 7382224,
+  "external_print_sha256": "22270692bb67efb591a1e55aeac9dde51c96e8ec835b352c14b669ff698b62ed",
   "text": "full.md",
-  "text_sha256": "65335054f507f18f3547c64e76cdfb5dd4be4b29c0bcd6e798b46412d13ad074",
+  "text_sha256": "504849ff8041b4e819870ad6a023300103e6e714e32a2d16ada69ed77f961dfd",
   "data": "pages.json",
   "data_sha256": "5c9abf659a5fe180a77daaf974b719dbcfd1f398ae3a38d1538de01102778a11",
   "counts": {
@@ -226,9 +224,8 @@
     "第二十七讲　人才接续决定开源生态的长久活力"
   ],
   "file_sha256": {
-    "COSP-20261228-P01.pdf": "22270692bb67efb591a1e55aeac9dde51c96e8ec835b352c14b669ff698b62ed",
-    "README.md": "b44016a5280ea4e0f20139aa9e2620ea1985631b21509808b057f35bec45910e",
-    "full.md": "65335054f507f18f3547c64e76cdfb5dd4be4b29c0bcd6e798b46412d13ad074",
+    "README.md": "69b01a1f1565f7690fc1a36692878d5e603b4c33c8ad7328600256e18987f2cc",
+    "full.md": "504849ff8041b4e819870ad6a023300103e6e714e32a2d16ada69ed77f961dfd",
     "pages.json": "5c9abf659a5fe180a77daaf974b719dbcfd1f398ae3a38d1538de01102778a11"
   }
 }

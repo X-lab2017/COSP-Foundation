@@ -2,7 +2,7 @@
 
 《开源通识读本》基金会版　·　第三阶段基线　·　PDF 第 47—49 页
 
-[正文试写 PDF](../editions/2026-12-25/stage-3/开源通识读本_基金会版_正文试写_专家评审稿.pdf)　[前言](preface.md)　[战略框架](claims.md)　[三级目录](outline.md)
+[第三阶段试写说明](../editions/2026-12-25/stage-3/README.md)　[前言](preface.md)　[战略框架](claims.md)　[三级目录](outline.md)
 
 <a id="part-1"></a>
 

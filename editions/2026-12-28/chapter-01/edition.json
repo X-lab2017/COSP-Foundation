@@ -4,16 +4,14 @@
   "variant": "三篇九章本 · 第一篇 国家战略 · 第一章 开源让更多人有能力自主创新",
   "date": "2026-12-28",
   "status": "第一章编写与排版基线",
-  "file": "COSP-20261228-C01.pdf",
   "pages": 15,
   "folios": [
     2,
     16
   ],
-  "sha256": "ed7937ff143ecfe7295236e6e911910de9b8005b56944f4dac5e3e464571619a",
-  "bytes": 2589459,
+  "external_print_sha256": "ed7937ff143ecfe7295236e6e911910de9b8005b56944f4dac5e3e464571619a",
   "text": "chapter.md",
-  "text_sha256": "e8d802a787a3dde827330346429cfc5700230b8e28691bdbbe97233ce8e3045e",
+  "text_sha256": "628038a7460fd525fb164a3a751bfbd4e13d7aa184d5d468c91a0096488d46f1",
   "data": "pages.json",
   "data_sha256": "747e7a77fa4bc8abf1d99aabab32cf4664d2efdea31ff57dabc861f65bd2ee61",
   "counts": {

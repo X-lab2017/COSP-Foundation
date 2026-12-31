@@ -2,7 +2,7 @@
 
 《开源通识读本》基金会版　·　第三阶段基线　·　PDF 第 8—10 页
 
-[正文试写 PDF](../editions/2026-12-25/stage-3/开源通识读本_基金会版_正文试写_专家评审稿.pdf)　[前言](preface.md)　[战略框架](claims.md)　[知识导引](guide.md)　[结论](conclusion.md)
+[第三阶段试写说明](../editions/2026-12-25/stage-3/README.md)　[前言](preface.md)　[战略框架](claims.md)　[知识导引](guide.md)　[结论](conclusion.md)
 
 全书分三篇、九章、二十七节、五十四目。点选节题阅读正文，点选目题可直达相应段落。另见[知识设计与逐章审读](../workbench/README.md)。
 

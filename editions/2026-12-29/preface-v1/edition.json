@@ -4,16 +4,14 @@
   "variant": "三篇九章本 · 卷首 · 前言　让开源成为中国创新的持久力量",
   "date": "2026-12-29",
   "status": "前言文字润色验收稿",
-  "file": "COSP-20261229-PRE-v1.pdf",
   "pages": 3,
   "folios": [
     "iii",
     "v"
   ],
-  "sha256": "afcff051f4b4a1efcc270c8b3928ef806c3ea5d63d51f127684380b3b2323400",
-  "bytes": 1459134,
+  "external_print_sha256": "afcff051f4b4a1efcc270c8b3928ef806c3ea5d63d51f127684380b3b2323400",
   "text": "preface.md",
-  "text_sha256": "3d64030747e8e4254f4dd3ef1982f989ee91d604ec81105587c8745e0a689d6a",
+  "text_sha256": "b4d067a95bc1ce90ad334b5d7fea8ae8d083d490e0eecad4c2b1b44d3eb752a1",
   "data": "pages.json",
   "data_sha256": "5ce7a4abc72cadc66942471951c4b47ddc765f52c4cb3e9fe25670b806150d7d",
   "counts": {

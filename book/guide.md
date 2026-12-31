@@ -2,7 +2,7 @@
 
 《开源通识读本》基金会版　·　第三阶段基线　·　PDF 第 6—7 页
 
-[正文试写 · 49 页](../editions/2026-12-25/stage-3/开源通识读本_基金会版_正文试写_专家评审稿.pdf)　[全书主张](claims.md)　[三级目录](outline.md)　[结论](conclusion.md)
+[第三阶段试写说明](../editions/2026-12-25/stage-3/README.md)　[全书主张](claims.md)　[三级目录](outline.md)　[结论](conclusion.md)
 
 ## 全书知识总图
 
