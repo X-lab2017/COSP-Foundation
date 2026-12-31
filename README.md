@@ -1,5 +1,32 @@
 # 开源通识读本　全球视野下的中国开源之路
 
+**卷首与第一篇　国家战略　·　2026 年 12 月 28 日验收　·　39 页**
+
+[验收 PDF](editions/2026-12-28/front-part-01/COSP-20261228-P01.pdf)　·　[逐页全文](editions/2026-12-28/front-part-01/full.md)　·　[目录与版本说明](editions/2026-12-28/front-part-01/README.md)　·　[后两篇编写基线](docs/writing-baseline.md)
+
+用战略主张统领知识体系，让知识成为读者形成判断的依据。本书面向党政领导干部、央国企及行业龙头企业决策者，讨论怎样以开放合作赢得创新主动权。
+
+| 篇章 | 读者面临的选择 | 当前入口 |
+| --- | --- | --- |
+| [卷首](editions/2026-12-28/front-part-01/full.md#pi) | 为什么从开源看自主创新、产业发展与共同治理？ | [前言](editions/2026-12-28/front-part-01/full.md#piii) · [全书目录](editions/2026-12-28/front-part-01/full.md#pvi) · [写给读者](editions/2026-12-28/front-part-01/full.md#pviii) |
+| 第一篇　国家战略 | 国家为什么要大力发展开源？ | [第一章](editions/2026-12-28/front-part-01/full.md#p2) · [第二章](editions/2026-12-28/front-part-01/full.md#p12) · [第三章](editions/2026-12-28/front-part-01/full.md#p20) |
+| 第二篇　企业与产业 | 企业为什么要持续投入开源？ | [第四至六章编写分工](workbench/next-six.md#c4) |
+| 第三篇　中国实践与共同治理 | 为什么需要依托开放原子共建开源生态？ | [第七至九章编写分工](workbench/next-six.md#c7) |
+
+本次验收范围为卷首与第一篇三章九讲。第二、三篇在目录中列出拟定篇目，章稿另行审定。
+
+## 第四至九章从这里开始
+
+1. 读[编写宪法](docs/constitution.md)与[编写基线](docs/writing-baseline.md)，对照[六章十八讲](workbench/next-six.md)，明确这一章帮助读者作什么决定。
+2. 查[第一篇概念与学理索引](workbench/first-part-index.md)，复制[章稿工作单](docs/templates/chapter.md)。案例限专家材料与同一案例的必要延伸。
+3. 按[版式与校对规范](docs/typesetting.md)制作校样。每讲以三页为限，小点连续排版。可复用[四页实样](docs/templates/print-samples.html)与[配套样式](docs/templates/reader.css)。
+
+---
+
+## 早期全书试写本　2026 年 12 月 26 日
+
+以下是各次试写时的目录、样章和页码，保留供回查。
+
 **三篇九章 · 27 节 · 54 目 · 100 页**　　2026 年 12 月 26 日
 
 [在线阅读](https://will-ww.github.io/COSP-Book/reading/strategy/)　·　[印刷本 PDF](editions/2026-12-26/strategy-100/COSP-20261226-100.pdf)　·　[逐页全文](editions/2026-12-26/strategy-100/full.md)　·　[目录与版本记录](editions/2026-12-26/strategy-100/README.md)　·　[开源知识库](https://will-ww.github.io/COSP-Book/)
@@ -14,15 +41,15 @@
 
 [全书知识总图](editions/2026-12-26/strategy-100/full.md#p6)　·　[开源知识树](editions/2026-12-26/strategy-100/full.md#p7)　·　[十组案例对读](editions/2026-12-26/strategy-100/full.md#p91)　·　[后记](editions/2026-12-26/strategy-100/full.md#p97)
 
-## 第一章编写基线　2026 年 12 月 27 日
+## 第一章单行样章　2026 年 12 月 27 日
 
 **[第一章　开源让更多人有能力自主创新](editions/2026-12-27/chapter-01/chapter.md)**　·　[打印 PDF](editions/2026-12-27/chapter-01/COSP-20261227-C01.pdf)　·　[可编辑 Word](editions/2026-12-27/chapter-01/COSP-20261227-C01.docx)　·　[编写与排版基线](editions/2026-12-27/chapter-01/README.md)
 
-本章为三篇九章本逐章扩写的第一份定稿，单独编为第 1—8 页。后续各章参考本章的论证方式、案例份量和双面版式。上列 100 页印刷本保留原貌。
+本章为三篇九章本逐章扩写的第一份定稿，单独编为第 1—8 页。其双面版式留作对照，后续章稿采用 12 月 28 日合订验收稿的连续排版。上列 100 页印刷本保留原貌。
 
 ## 两个版本分别维护
 
-本仓库维护三篇九章印刷本 `COSP-20261226-100`。另一本[五篇十六章 · 308 页合订本](https://will-ww.github.io/COSP-Book/reading/)沿用 [COSP-Book 的目录与书签](https://github.com/will-ww/COSP-Book/blob/main/book/current/workbook.md)，版本号为 `COSP-20261225-308`。两册各有独立的章节和页码，引用时请注明版本。
+本仓库维护三篇九章本的历次试写稿和分篇验收稿。另一本[五篇十六章 · 308 页合订本](https://will-ww.github.io/COSP-Book/reading/)沿用 [COSP-Book 的目录与书签](https://github.com/will-ww/COSP-Book/blob/main/book/current/workbook.md)，版本号为 `COSP-20261225-308`。两册各有独立的章节和页码，引用时请注明版本。
 
 ## 历次编写材料
 
@@ -36,7 +63,7 @@
 
 > **以开放合作赢得创新主动权。** 大力发展开源，是我国增强自主创新能力、夯实产业基础、提升国际竞争力的一项战略选择。开源改变了谁能参与创新，也改变了谁有能力决定下一步往哪里走。
 
-这本读本面向党政领导干部、央国企及行业龙头企业决策者。第三阶段已完成三篇九章、二十七节、五十四目的正文试写与逐章审读。两册共同作为下一阶段选取政策、事实、数据和案例的编写基线。
+这本读本面向党政领导干部、央国企及行业龙头企业决策者。第三阶段已完成三篇九章、二十七节、五十四目的正文试写与逐章审读。两册保留当时的论证和选材依据。
 
 ### 三篇九章
 

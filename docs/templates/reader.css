@@ -1,0 +1,122 @@
+/* 《开源通识读本》　A4 章稿校样，沿用卷首与第一篇验收稿的字号与镜像页边距。
+   每个 .page 对应一页，偶数页另加 even。分页面由编辑确认，溢出时请调整文字或断页。 */
+@page {size:A4;margin:0}
+:root {
+  --blue:#183973; --ink:#172b49; --text:#202933; --red:#a52a2c;
+  --mid:#435c80; --light:#eff4fb; --rule:#b6c6dd;
+  --ser:"Noto Serif CJK SC",serif; --sans:"Noto Sans CJK SC",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:white;color:var(--text);font-family:var(--ser);font-weight:400}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page {
+  position:relative; width:210mm; height:296.92mm; background:white;
+  break-after:page; --fs:11.7pt; --lh:1.641026; --gp:5.6pt;
+}
+.page:last-child {break-after:auto}
+article {position:absolute; top:54pt; left:62.6pt; right:52.75pt}
+.page.even article {left:52.75pt; right:62.6pt}
+.foot {position:absolute; width:100%; text-align:center; bottom:30.3pt;
+  font:400 11pt/1.4 var(--ser); color:#344154}
+@media screen {
+  body {background:#e1e6ee}
+  .page {margin:8mm auto; box-shadow:0 1mm 3mm #26375326}
+}
+
+/* 章、讲、目和连读正文 */
+a{text-decoration:none;color:inherit}
+sup{font:normal 7.3pt var(--sans);color:#38598c;vertical-align:super;line-height:0;padding:0 .5pt;white-space:nowrap}
+p,h1,h2,h3,h4,figure,section{margin:0}
+p{font-size:var(--fs);line-height:var(--lh);margin:0 0 var(--gp);text-align:justify;text-indent:2em;line-break:strict;word-break:normal;overflow-wrap:normal}
+p:last-child{margin-bottom:0}
+strong{color:var(--blue)}
+h1,h2,h3,h4{font-weight:700;color:var(--ink);line-break:strict}
+h1{font-size:20pt;line-height:1.5;margin-bottom:5pt;letter-spacing:.06pt}
+h1 span,h2 span{color:var(--blue);padding-right:.8em}
+h2{font-size:19.35pt;letter-spacing:0;line-height:1.49;margin-bottom:8.2pt}
+h2>span{font-size:15.15pt;padding-right:12pt}
+h3{font-size:13.8pt;line-height:1.54;margin:10.65pt 0 4.3pt}
+h3:first-child{margin-top:0}
+h4{font:700 11.6pt/1.55 var(--sans)}
+.bridge{font:700 12pt/1.56 var(--sans);color:#244571;margin:0 0 13pt}
+p{line-break:strict;orphans:2;widows:2}
+b{font-weight:700}
+p b{color:#183969}
+.clear{clear:both}
+.lead{font-size:12.55pt;line-height:1.73;color:var(--ink);font-weight:700;text-indent:0;margin-bottom:9pt}
+.note{font:400 9.05pt/1.54 var(--sans);color:#455b7b;margin-top:6pt}
+.note+p{margin-top:9pt}
+.summary {font-size:16.7pt; line-height:1.55; margin:0 0 11pt}
+.summary>span {font:700 13.7pt/1.55 var(--ser);color:var(--red);padding:0}
+.summary.cut {clear:both; padding-top:9pt; margin:12pt 0 5pt; border-top:.6pt solid #afbdd2}
+
+/* 概念与学理 */
+.side {float:right; clear:right; width:152pt; margin:3pt 0 7pt 16.9pt;
+  padding:10pt 10.15pt 10.2pt; border-top:1.2pt solid #3c5b87;
+  background:#eff3f8; break-inside:avoid}
+.side h4 {font:700 11.15pt/1.48 var(--ser); color:var(--ink); margin:0 0 4pt}
+.side h4 label {font:700 9.15pt/1.4 var(--sans); color:var(--blue);
+  margin-right:6pt; letter-spacing:.25pt}
+.side p {font:400 10pt/1.67 var(--ser); text-indent:0}
+.side.th{background:#f3f3f6;border-color:#6a769d}
+.side.th h4 label{color:#484f7b}
+
+/* 开源简史 */
+.module{font:700 10.8pt/1.55 var(--sans);color:var(--red);border-top:1.25pt solid var(--blue);letter-spacing:.35pt;padding-top:7pt;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:5pt}
+.module small{font-size:9.1pt;font-weight:400;color:var(--mid);letter-spacing:0}
+.module+h2{font-size:16.2pt;margin-bottom:6pt}
+.hist{border-left:1.3pt solid #9fb5d6;margin:8pt 0 8pt 7pt}
+.event{display:grid;grid-template-columns:40pt 1fr;align-items:baseline;position:relative;padding:5pt 0 5pt 13pt;margin:0}
+.event:before{content:"";position:absolute;background:var(--red);box-shadow:0 0 0 2pt white;top:11pt;left:-4pt;width:7pt;height:7pt;border-radius:50%}
+.event .yr{font:700 11.05pt var(--sans);color:var(--red);font-variant-numeric:tabular-nums}
+.event div{font-size:10.6pt;line-height:1.57}
+.event b{font:700 10.5pt var(--sans);color:var(--blue);padding-right:5pt}
+.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:5pt;margin:8pt 0 9pt}
+.stages div{padding:7pt 8pt 8pt;border-top:1pt solid var(--blue);background:var(--light);font:400 9.8pt/1.54 var(--ser)}
+.stages b,.stages strong{font:700 10.25pt/1.5 var(--sans);display:block;color:var(--blue)}
+.stages strong{color:var(--red);margin-bottom:3pt;font-size:9.85pt}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:9pt;margin:7pt 0 8pt}
+.people img{width:44pt;height:44pt;object-fit:cover;float:left;margin-right:7pt}
+.people b{display:block;font:700 10.8pt/1.65 var(--ser);color:var(--blue)}
+.people span{display:block;font:400 8.8pt/1.56 var(--sans);color:var(--mid)}
+.people section{border-top:.7pt solid var(--rule);padding-top:6.8pt}
+.people p{clear:both;font:400 9.75pt/1.54 var(--ser);padding-top:4.3pt;text-indent:0;text-align:left}
+.feature{padding:11pt 13pt 13pt;margin:5pt 0 0}
+.feature .module{padding:0;border-top:0;margin:0 0 6pt;line-height:1.5}
+.feature h2{font-size:15.45pt;line-height:1.52;color:#192d4c}
+.feature .note{font-size:8.8pt}
+.feature>p{font-size:11.2pt;line-height:1.62}
+.chronicle{background:#faf5ec;border-top:1.3pt solid #a17336}
+.chronicle .module,.chronicle .yr{color:#925219}
+.chronicle .module small{color:#755f44}
+.chronicle .event{padding-top:4.75pt;padding-bottom:4.75pt}
+.chronicle .event div{font-size:10.55pt}
+.chronicle .hist{border-color:#cfb78c}
+.chronicle .hist .event:before{background:#a56a25}
+.chronicle .stages div{background:#f3ead9;border-color:#ba874e}
+.chronicle .stages strong{color:#8a541c}
+.chronicle .people section{border-color:#ded0b7}
+.chronicle .people img{width:39pt;height:39pt;margin-right:6pt}
+.chronicle .people span{font-family:"Liberation Serif",serif;font-size:9.15pt}
+.chronicle .people b{font-size:10.3pt}
+.chronicle .people p{font-size:9.7pt}
+
+/* 政策对读、数说开源 */
+.box{clear:both;margin:12pt 0 7pt;padding:9pt 12pt 10pt;background:var(--light);border-top:1.2pt solid var(--blue);break-inside:avoid}
+.box h4{font:700 12pt/1.52 var(--sans);color:var(--ink);margin-bottom:5pt}
+.box label{font:700 10.6pt/1.45 var(--sans);color:var(--red);margin-right:9pt}
+.box p{font-size:11.05pt;line-height:1.72;margin-bottom:4.5pt}
+.box p:last-child{margin:0}
+.box.data p{font-size:11.4pt;line-height:1.68;text-indent:0}
+.box.policy{border-color:#ad5956;background:#faf0ef;padding:10pt 13pt 12pt}
+.box.policy label{color:#a42e2c}
+.box.policy h4,.box.data h4{font-family:var(--ser);font-size:12.3pt}
+.box.data,.feature.datafull{border-color:#305483;border-top:1.25pt solid #335a92;background:#eef4fb;padding:11pt 13pt 12pt;border-bottom:none}
+.box.data label,.feature.datafull .module{color:#1c4e88}
+.box.data p{font-size:11.1pt}
+.growth{display:flex;justify-content:space-evenly;align-items:flex-end;margin:9pt 0 5pt}
+.growth>div{width:19.9%;text-align:center;font:400 9.5pt/1.55 var(--sans);color:#475e7e}
+.growth>div b{font-size:10.5pt;color:#143b7b}
+.growth>div>div{margin:3pt 23% 3pt;background:#5676aa}
+.growth>div:last-child>div{background:#a3262c}
+.growth>div span{display:block;border-top:.5pt solid #aabbcc;padding-top:3pt}
