@@ -1,6 +1,14 @@
 # 开源通识读本　全球视野下的中国开源之路
 
-**卷首与第一篇　国家战略　·　2026 年 12 月 28 日验收　·　39 页**
+**第一章　开源让更多人有能力自主创新　·　2026 年 12 月 28 日编写基线　·　15 页**
+
+[样章 PDF](editions/2026-12-28/chapter-01/COSP-20261228-C01.pdf)　·　[逐页正文](editions/2026-12-28/chapter-01/chapter.md)　·　[数说开源](editions/2026-12-28/chapter-01/chapter.md#p14)　·　[本章结论](editions/2026-12-28/chapter-01/chapter.md#p16)　·　[版本与编写说明](editions/2026-12-28/chapter-01/README.md)
+
+> 一项开源成果所能支持的创新，可以超出原有合作的范围。国家发展开源的一项战略意义，就在于让更多使用者有机会成为自主创新的发起者。
+
+第一章以本次单行样章为准，保留合订稿印刷页码 2—16。下列卷首与第一篇验收稿按原有页码保留，引用时请注明版本。
+
+## 卷首与第一篇　国家战略　·　2026 年 12 月 28 日验收　·　39 页
 
 [验收 PDF](editions/2026-12-28/front-part-01/COSP-20261228-P01.pdf)　·　[逐页全文](editions/2026-12-28/front-part-01/full.md)　·　[目录与版本说明](editions/2026-12-28/front-part-01/README.md)　·　[后两篇编写基线](docs/writing-baseline.md)
 
@@ -9,17 +17,17 @@
 | 篇章 | 读者面临的选择 | 当前入口 |
 | --- | --- | --- |
 | [卷首](editions/2026-12-28/front-part-01/full.md#pi) | 为什么从开源看自主创新、产业发展与共同治理？ | [前言](editions/2026-12-28/front-part-01/full.md#piii) · [全书目录](editions/2026-12-28/front-part-01/full.md#pvi) · [写给读者](editions/2026-12-28/front-part-01/full.md#pviii) |
-| 第一篇　国家战略 | 国家为什么要大力发展开源？ | [第一章](editions/2026-12-28/front-part-01/full.md#p2) · [第二章](editions/2026-12-28/front-part-01/full.md#p12) · [第三章](editions/2026-12-28/front-part-01/full.md#p20) |
+| 第一篇　国家战略 | 国家为什么要大力发展开源？ | [第一章现行样章](editions/2026-12-28/chapter-01/chapter.md#p2) · [第二章](editions/2026-12-28/front-part-01/full.md#p12) · [第三章](editions/2026-12-28/front-part-01/full.md#p20) |
 | 第二篇　企业与产业 | 企业为什么要持续投入开源？ | [第四至六章编写分工](workbench/next-six.md#c4) |
 | 第三篇　中国实践与共同治理 | 为什么需要依托开放原子共建开源生态？ | [第七至九章编写分工](workbench/next-six.md#c7) |
 
-本次验收范围为卷首与第一篇三章九讲。第二、三篇在目录中列出拟定篇目，章稿另行审定。
+该验收稿包括卷首与第一篇三章九讲。其目录中第二、三篇为当时的拟定篇目。
 
 ## 第四至九章从这里开始
 
 1. 读[编写宪法](docs/constitution.md)与[编写基线](docs/writing-baseline.md)，对照[六章十八讲](workbench/next-six.md)，明确这一章帮助读者作什么决定。
 2. 查[第一篇概念与学理索引](workbench/first-part-index.md)，复制[章稿工作单](docs/templates/chapter.md)。案例限专家材料与同一案例的必要延伸。
-3. 按[版式与校对规范](docs/typesetting.md)制作校样。每讲以三页为限，小点连续排版。可复用[四页实样](docs/templates/print-samples.html)与[配套样式](docs/templates/reader.css)。
+3. 按[版式与校对规范](docs/typesetting.md)制作校样。保持样章文字密度，按理解需要安排篇幅，小点连续排版。可复用[四页实样](docs/templates/print-samples.html)与[配套样式](docs/templates/reader.css)。
 
 ---
 

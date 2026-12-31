@@ -1,12 +1,12 @@
 # 《开源通识读本》基金会版协作说明
 
-先读[编写宪法](docs/constitution.md)、[基金会需求](docs/foundation-brief.md)和[本轮编写基线](docs/writing-baseline.md)。以 2026 年 12 月 28 日[卷首与第一篇验收稿](editions/2026-12-28/front-part-01/README.md)为当前样本。先对照[前言](editions/2026-12-28/front-part-01/full.md#piii)和[目录](editions/2026-12-28/front-part-01/full.md#pvi)，再查[六章十八讲分工](workbench/next-six.md)与[已讲概念和学理](workbench/first-part-index.md)。
+先读[编写宪法](docs/constitution.md)、[基金会需求](docs/foundation-brief.md)和[本轮编写基线](docs/writing-baseline.md)。第一章以[2026 年 12 月 28 日单行样章](editions/2026-12-28/chapter-01/README.md)为准。卷首和第二、三章仍可对照[卷首与第一篇验收稿](editions/2026-12-28/front-part-01/README.md)，引用时区分两版页码。先对照[前言](editions/2026-12-28/front-part-01/full.md#piii)和[目录](editions/2026-12-28/front-part-01/full.md#pvi)，再查[六章十八讲分工](workbench/next-six.md)与[已讲概念和学理](workbench/first-part-index.md)。
 
 第四至九章沿用三篇九章二十七讲的编排。后两篇目录为拟定篇目。早期[主张](book/claims.md)、[三级目录](book/outline.md)及[工作本](workbench/README.md)保留论证和审读记录。旧节号、固定目数、双面定额和页数不沿用。
 
 - 用战略主张统领知识体系，让知识成为读者形成判断的依据。先按[章稿工作单](docs/templates/chapter.md)确定本篇、本章和三讲的关系，再组织材料。面向没有技术背景的决策者，保留有力的原句和必要的事实关系。
 - 优先吸收专家主张。只用专家给定的案例或沿原案例核实的延伸。没有材料先留待核项。讲话、政策、事实与编者推论分开，书目统一收入书末附录。
-- 遵守[排版与印样规范](docs/typesetting.md)。每讲通常二至三个小点，连同本讲栏目不超过三页，按文意连续排。章号置于章题前，特色栏目按需使用，章末结论不强制另起页。
+- 遵守[排版与印样规范](docs/typesetting.md)。每讲通常二至三个小点，按文意连续排。篇幅以没有技术背景的读者能独立读懂为准，图表和专栏就近交代必要概念。章号置于章题前，特色栏目按需使用，章末结论不强制另起页。
 - 每章动笔前明确读者要作什么判断。写完回看基金会的三个问题，核对本章主张、知识取舍和证据边界，精修后再进入下一章。
 - 以本仓库三篇九章为准。按[选材表](docs/methods.md)回查五篇十六章底稿，保留能支撑本章判断的成熟论述。不要把原书的章次、排版和知识点数量直接移入本版。
 - 修改先落在 Markdown。要能说清哪项需求、哪个判断受到了影响。若改动影响其他章目，同时复核前言、主张、目录和首页链接。目录编号须能逐级对应。

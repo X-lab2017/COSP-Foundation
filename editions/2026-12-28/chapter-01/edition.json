@@ -1,0 +1,150 @@
+{
+  "edition": "COSP-20261228-C01",
+  "title": "开源通识读本",
+  "variant": "三篇九章本 · 第一篇 国家战略 · 第一章 开源让更多人有能力自主创新",
+  "date": "2026-12-28",
+  "status": "第一章编写与排版基线",
+  "file": "COSP-20261228-C01.pdf",
+  "pages": 15,
+  "folios": [
+    2,
+    16
+  ],
+  "sha256": "ed7937ff143ecfe7295236e6e911910de9b8005b56944f4dac5e3e464571619a",
+  "bytes": 2589459,
+  "text": "chapter.md",
+  "text_sha256": "e8d802a787a3dde827330346429cfc5700230b8e28691bdbbe97233ce8e3045e",
+  "data": "pages.json",
+  "data_sha256": "747e7a77fa4bc8abf1d99aabab32cf4664d2efdea31ff57dabc861f65bd2ee61",
+  "counts": {
+    "chapter": 1,
+    "lesson": 3,
+    "section": 9,
+    "concept": 8,
+    "theory": 6,
+    "feature": 3,
+    "conclusion": 1
+  },
+  "bookmarks": [
+    {
+      "level": 1,
+      "title": "第一章　开源让更多人有能力自主创新",
+      "pdf_page": 1,
+      "folio": "2"
+    },
+    {
+      "level": 2,
+      "title": "第一讲　开源扩大了自主创新的空间",
+      "pdf_page": 2,
+      "folio": "3"
+    },
+    {
+      "level": 3,
+      "title": "一、芯片的研制者怎样成了操作系统的改进者",
+      "pdf_page": 2,
+      "folio": "3"
+    },
+    {
+      "level": 3,
+      "title": "二、一个行业急需的改进，能不能先用起来",
+      "pdf_page": 3,
+      "folio": "4"
+    },
+    {
+      "level": 3,
+      "title": "三、让一家企业的改进成为同行的积累",
+      "pdf_page": 4,
+      "folio": "5"
+    },
+    {
+      "level": 3,
+      "title": "开源简史　开源五十年　从分享程序到共同维护",
+      "pdf_page": 5,
+      "folio": "6"
+    },
+    {
+      "level": 3,
+      "title": "开源简史　让后来的人有权改，也有办法一起改",
+      "pdf_page": 6,
+      "folio": "7"
+    },
+    {
+      "level": 2,
+      "title": "第二讲　开源协作让产业需求牵引科研攻关",
+      "pdf_page": 7,
+      "folio": "8"
+    },
+    {
+      "level": 3,
+      "title": "一、生产中的发现怎样成为共同的研究课题",
+      "pdf_page": 7,
+      "folio": "8"
+    },
+    {
+      "level": 3,
+      "title": "二、企业参与联合攻关，从共同选题开始",
+      "pdf_page": 8,
+      "folio": "9"
+    },
+    {
+      "level": 3,
+      "title": "三、让生产中的发现改变研究方向",
+      "pdf_page": 9,
+      "folio": "10"
+    },
+    {
+      "level": 3,
+      "title": "政策对读　把开放研究成果同开放应用场景联系起来",
+      "pdf_page": 9,
+      "folio": "10"
+    },
+    {
+      "level": 2,
+      "title": "第三讲　开源让一次突破带动更多探索",
+      "pdf_page": 10,
+      "folio": "11"
+    },
+    {
+      "level": 3,
+      "title": "一、从开源鸿蒙出发，走进矿井和隧道",
+      "pdf_page": 10,
+      "folio": "11"
+    },
+    {
+      "level": 3,
+      "title": "二、AI 卫星与太空算力，天地之间怎样分工",
+      "pdf_page": 11,
+      "folio": "12"
+    },
+    {
+      "level": 3,
+      "title": "三、从“一生一芯”看一次合作留下了什么",
+      "pdf_page": 12,
+      "folio": "13"
+    },
+    {
+      "level": 3,
+      "title": "数说开源　从三张地图看中国开源的世界位置",
+      "pdf_page": 13,
+      "folio": "14"
+    },
+    {
+      "level": 3,
+      "title": "数说开源　同一项改进，在三张图上怎样留下记录",
+      "pdf_page": 14,
+      "folio": "15"
+    },
+    {
+      "level": 2,
+      "title": "本章结论　把产业优势转化为自主创新优势",
+      "pdf_page": 15,
+      "folio": "16"
+    }
+  ],
+  "prior_edition": "COSP-20261228-P01",
+  "prior_folios": [
+    2,
+    11
+  ],
+  "data_note": "全球排名沿用《2026 全球开源发展报告》报告年度。2026 年末中国跨平台数据采用编研组确认值，计入 AtomGit 补充量，不用于重排全球名次。"
+}
