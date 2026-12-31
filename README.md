@@ -1,10 +1,10 @@
 # 开源通识读本　全球视野下的中国开源之路
 
-## 卷首与第一篇　国家战略　·　统稿精修评审稿　·　2026 年 12 月 28 日
+## 卷首与第一篇　国家战略　·　统稿精修评审稿（卷首校订）　·　2026 年 12 月 29 日
 
-[评审 PDF](editions/2026-12-28/front-part-01-v2/COSP-20261228-P01-v2.pdf)　·　[逐页全文](editions/2026-12-28/front-part-01-v2/full.md)　·　[三章九讲](editions/2026-12-28/front-part-01-v2/full.md#pvi)　·　[概念与学理索引](editions/2026-12-28/front-part-01-v2/full.md#p55)　·　[统稿说明](editions/2026-12-28/front-part-01-v2/README.md)
+[评审 PDF](editions/2026-12-29/front-part-01-v3/COSP-20261229-P01-v3.pdf)　·　[逐页全文](editions/2026-12-29/front-part-01-v3/full.md)　·　[三章九讲](editions/2026-12-29/front-part-01-v3/full.md#pvi)　·　[概念与学理索引](editions/2026-12-29/front-part-01-v3/full.md#p55)　·　[统稿说明](editions/2026-12-29/front-part-01-v3/README.md)
 
-本次合卷共 68 页，沿用第一章 17 页基线。[第一章](editions/2026-12-28/front-part-01-v2/full.md#p2)讲使用者怎样成为自主创新的发起者，[第二章](editions/2026-12-28/front-part-01-v2/full.md#p19)讲产业共同依靠的技术怎样长期供给，[第三章](editions/2026-12-28/front-part-01-v2/full.md#p37)讲中国的创造怎样成为各国同行继续创新的起点。下列单行样章与原验收稿保留原页码。
+本次合卷共 68 页。[写给读者](editions/2026-12-29/front-part-01-v3/full.md#pix)恢复《全书整合评审稿》原页，其他 67 页沿用[上一版](editions/2026-12-28/front-part-01-v2/README.md)。[第一章](editions/2026-12-29/front-part-01-v3/full.md#p2)讲使用者怎样成为自主创新的发起者，[第二章](editions/2026-12-29/front-part-01-v3/full.md#p19)讲产业共同依靠的技术怎样长期供给，[第三章](editions/2026-12-29/front-part-01-v3/full.md#p37)讲中国的创造怎样成为各国同行继续创新的起点。下列单行样章与原验收稿保留原页码。
 
 **第一章　开源让更多人有能力自主创新　·　2026 年 12 月 28 日编写基线　·　17 页**
 
