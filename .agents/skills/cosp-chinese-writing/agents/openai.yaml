@@ -1,4 +1,13 @@
 interface:
-  display_name: "COSP 中文通识写作与润色"
-  short_description: "面向非技术背景决策者，写清开源主张、判断依据和人的选择，保护已验收文字。"
-  default_prompt: "请用 $cosp-chinese-writing 审读这份通识稿，保留术语、证据和作者语气，交付清稿和逐处对照。"
+  display_name: COSP 通识教材写作与深度精修 v2.0
+  short_description: 面向非技术背景决策者，从读者判断倒推通识叙事，精修章稿并保护验收文字。
+  default_prompt: 请用 $cosp-chinese-writing 对照指定底稿和前言，审读并深修这一章，保留成熟段落，交付清稿和逐处对照。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

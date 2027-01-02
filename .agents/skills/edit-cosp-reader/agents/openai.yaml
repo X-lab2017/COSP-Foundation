@@ -1,0 +1,13 @@
+interface:
+  display_name: 开源通识读本 · 讲读润色
+  short_description: 按纸书顺读精修开源通识读本，贯通讲解、题目、概念、图表与章末判断
+  default_prompt: 用 $edit-cosp-reader 精修指定书稿，按读者会追问的次序串讲，保留事实、出处与已定主张，另列可核对的改稿记录。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

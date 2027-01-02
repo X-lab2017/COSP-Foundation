@@ -1,0 +1,12 @@
+interface:
+  display_name: polish chinese primer
+  short_description: 精修中文通识读本、干部读本、行业培训教材和长篇科普书稿，适用于整本统稿、分章润色、成熟稿复查、作者声音保护及清稿与逐项对照交付。先诊断全书再作最小必要修改，允许零修改，不新增事实，保留页标标题和链接，以可还原记录及机器校验支持作者评审；不用于无依据重写、事实补写或单纯校对排版。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
