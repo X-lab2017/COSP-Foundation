@@ -9,6 +9,10 @@
 | 纸书讲授 | [读本编辑](edit-cosp-reader/SKILL.md) | 正文、边栏、图表和专栏怎样在同一页配合 |
 | 成稿精修 | [中文通识读本精修](polish-chinese-primer/SKILL.md) | 哪些地方还应改，哪些好句和原有分寸应当保留 |
 
+## 从讲题到版面
+
+按[正文、边栏与专名](cosp-chapter-review/references/reading.md)安排每讲。先把概念和学理在正文中讲透，色块跟随同页相应段落。讲内连排，讲末自然留白。按[工作单](cosp-chapter-review/references/worksheet.md)逐处检查词义、首见与复现，核对卷首和正文的适用范围。重排后用[边栏检查工具](cosp-chapter-review/scripts/check_sidebars.py)初查相邻原词，横栏和讲解深度另行审读。
+
 ## 每章交付前的最后一道工序
 
 完成试排后做[独立审读与复验](cosp-chapter-review/references/final-read.md)。先让未参与本章写作的审读者只看清稿，完整读完，写下自己的判断和改变判断的条件。拿回复述，再核对原意、证据、页码和易误读的原句。记录修改或保留的理由。
